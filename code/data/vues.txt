@@ -1,0 +1,7 @@
+# id|nom|astre|distance_rayons|hauteur_deg|infos|texte
+c_interieur|Les planètes rocheuses|soleil|700|38|Planètes: Mercure, Vénus, la Terre, Mars|Les quatre planètes proches du Soleil ont une surface solide. Accélère le temps pour les voir tourner.
+c_asteroides|La ceinture d'astéroïdes|soleil|1500|32|Position: entre Mars et Jupiter;Astres connus: plus d'un million|Des blocs de roche restés de la naissance des planètes. Ils sont en réalité si espacés que les sondes la traversent sans danger. Les points montrés ici sont illustratifs.
+c_geantes|Les planètes géantes|soleil|9500|35|Planètes: Jupiter, Saturne, Uranus, Neptune|Au-delà de la ceinture d'astéroïdes, tout est immense et très éloigné.
+c_kuiper|La ceinture de Kuiper|soleil|15500|40|Position: au-delà de Neptune;Astres célèbres: Pluton, Éris, Arrokoth|Un vaste anneau de mondes glacés d'où viennent certaines comètes. Les points montrés ici sont illustratifs.
+c_galileennes|Les lunes de Galilée|jupiter|42|14|Lunes: Io, Europe, Ganymède, Callisto;Découverte: janvier 1610|En voyant ces quatre points tourner autour de Jupiter, Galilée a compris que tout ne tournait pas autour de la Terre.
+c_saturne|Le cortège de Saturne|saturne|28|16|Lunes connues: plus de 270|Saturne possède le plus grand nombre de lunes connues de tout le Système solaire.

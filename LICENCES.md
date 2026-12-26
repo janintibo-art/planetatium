@@ -5,10 +5,13 @@ Le jeu est gratuit. Les données viennent de projets ouverts, à citer si tu les
 | Élément | Source | Conditions |
 |---|---|---|
 | Cartes du Soleil, des planètes, de la Lune et de la Voie lactée | [Solar System Scope](https://www.solarsystemscope.com/textures/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Images redimensionnées. |
-| Étoiles | [HYG Database 4.1](https://www.astronexus.com/projects/hyg), David Nash | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Le fichier dérivé `data/etoiles.bin`, contenu dans l'application, reste sous CC BY-SA 4.0. |
+| Étoiles | [HYG Database 4.1](https://www.astronexus.com/projects/hyg), David Nash | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Le fichier dérivé `data/etoiles.bin`, contenu dans le jeu et dans `code/data`, reste sous CC BY-SA 4.0. |
 | Tracés des constellations | [d3-celestial](https://github.com/ofrohn/d3-celestial), Olaf Frohn | [BSD 3 clauses](licences/d3-celestial_BSD-3-Clause.txt) |
 | Moteur de jeu | [Godot Engine](https://godotengine.org) | [MIT](licences/Godot_MIT.txt) et [composants tiers](licences/Godot_composants_tiers.txt) |
-| Bibliothèques Android | AndroidX et Kotlin | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| Bibliothèques Android | AndroidX et Kotlin | [Apache 2.0](licences/Apache-2.0.txt) |
+| Module VR, version Quest 3 | [Godot OpenXR Vendors](https://github.com/GodotVR/godot_openxr_vendors) | [MIT](licences/Godot_OpenXR_Vendors_MIT.txt) |
+| Chargeur OpenXR, version Quest 3 | Khronos Group | [Apache 2.0](licences/Apache-2.0.txt) |
+| Éléments Meta, version Quest 3 | © Facebook Technologies, LLC and its affiliates | [Oculus SDK License Agreement](https://developer.oculus.com/licenses/oculussdk/) |
 
 ## Cartes des lunes et des petits mondes
 

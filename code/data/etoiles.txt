@@ -1,0 +1,40 @@
+# id|nom|AD_deg|dec|distance_al|rayon_solaire|temperature|constellation|texte
+proxima|Proxima du Centaure|217.4289|-62.6795|4.2465|0.154|3040|Centaure|L'étoile la plus proche du Soleil. Cette naine rouge est invisible à l'œil nu et possède au moins une planète confirmée.
+rigilkent|Alpha du Centaure A|219.9021|-60.8340|4.37|1.22|5790|Centaure|Une étoile très semblable au Soleil. Elle forme un couple serré avec Alpha du Centaure B.
+barnard|Étoile de Barnard|269.4521|4.6934|5.96|0.19|3200|Ophiuchus|La plus rapide dans notre ciel : elle se déplace de la largeur de la pleine Lune en environ 180 ans.
+sirius|Sirius|101.2872|-16.7161|8.6|1.71|9940|Grand Chien|L'étoile la plus brillante du ciel nocturne. Une naine blanche, Sirius B, l'accompagne.
+epseri|Epsilon Eridani|53.2327|-9.4583|10.5|0.74|5080|Éridan|Une jeune étoile voisine, entourée de disques de poussière.
+procyon|Procyon|114.8255|5.2250|11.46|2.05|6530|Petit Chien|Un sommet du Triangle d'hiver, avec Sirius et Bételgeuse.
+tauceti|Tau Ceti|26.0170|-15.9375|11.9|0.79|5340|Baleine|Une étoile calme, proche cousine du Soleil, souvent citée en science-fiction.
+altair|Altaïr|297.6958|8.8683|16.7|1.8|7600|Aigle|Elle tourne si vite, en environ 9 heures, qu'elle est aplatie aux pôles.
+vega|Véga|279.2347|38.7837|25.0|2.5|9600|Lyre|Elle sera l'étoile polaire dans environ 12 000 ans et a longtemps servi de référence pour mesurer l'éclat des étoiles.
+fomalhaut|Fomalhaut|344.4127|-29.6222|25.1|1.84|8590|Poisson austral|Une étoile jeune entourée d'un spectaculaire anneau de débris.
+pollux|Pollux|116.3290|28.0262|33.8|9.1|4700|Gémeaux|La géante orange la plus proche du Soleil, avec une planète probable.
+arcturus|Arcturus|213.9153|19.1824|36.7|25.4|4290|Bouvier|La plus brillante de l'hémisphère nord céleste. Prolongez le manche de la Grande Casserole pour la trouver.
+capella|Capella|79.1723|45.9980|42.9|12|4970|Cocher|Un système de quatre étoiles, dont deux géantes jaunes très proches.
+castor|Castor|113.6494|31.8883|51|2.1|10290|Gémeaux|Un seul point à l'œil nu, mais six étoiles en réalité.
+aldebaran|Aldébaran|68.9802|16.5093|65|45|3900|Taureau|L'œil rouge du Taureau, une géante environ 45 fois plus grande que le Soleil.
+regulus|Régulus|152.0930|11.9672|79|4.2|11600|Lion|Le cœur du Lion. Sa rotation très rapide l'aplatit fortement.
+algol|Algol|47.0422|40.9556|90|2.7|13000|Persée|L'étoile du Démon : son éclat baisse tous les 2,87 jours quand sa compagne passe devant elle.
+achernar|Achernar|24.4285|-57.2368|139|7|15000|Éridan|Une des étoiles les plus aplaties connues.
+spica|Spica|201.2983|-11.1613|250|7.5|25000|Vierge|Deux étoiles bleues si proches que leur gravité les étire en forme d'œuf.
+mira|Mira|34.8366|-2.9776|300|350|3000|Baleine|Une géante qui pulse : visible à l'œil nu, puis invisible, sur environ 11 mois.
+canopus|Canopus|95.9880|-52.6957|310|71|7400|Carène|La deuxième étoile la plus brillante du ciel nocturne, utilisée par des sondes pour s'orienter.
+polaris|Polaris, l'étoile polaire|37.9546|89.2641|433|46|6000|Petite Ourse|Elle indique le nord presque exactement. Elle paraît immobile pendant que le ciel tourne autour d'elle.
+antares|Antarès|247.3519|-26.4320|550|680|3660|Scorpion|Supergéante rouge. À la place du Soleil, elle engloberait l'orbite de Mars.
+betelgeuse|Bételgeuse|88.7929|7.4071|550|760|3600|Orion|Une supergéante rouge en fin de vie, qui explosera en supernova, sans doute d'ici 100 000 ans.
+rigel|Rigel|78.6345|-8.2016|860|78|12100|Orion|Une supergéante bleue, le pied d'Orion, des dizaines de milliers de fois plus lumineuse que le Soleil.
+deneb|Deneb|310.3580|45.2803|2600|200|8500|Cygne|Un sommet du Triangle d'été. Sa distance reste mal connue tant elle est lointaine.
+mucephei|Mu Cephei, l'étoile grenat|325.8769|58.7800|2800|1000|3750|Céphée|Une des plus grandes étoiles visibles à l'œil nu, d'un rouge profond.
+uyscuti|UY Scuti|276.9035|-12.4663|5900|909|3550|Écu de Sobieski|Une supergéante rouge parmi les plus grandes étoiles connues. Sa taille reste incertaine.
+wolf359|Wolf 359|164.1204|7.0147|7.86|0.144|2800|Lion|Une des plus petites et des plus faibles étoiles proches du Soleil. Invisible à l'œil nu.
+denebola|Dénébola|177.2649|14.5721|35.9|1.73|8500|Lion|La queue du Lion. Elle tourne très vite sur elle-même et un disque de poussière l'entoure.
+mizar|Mizar|200.9814|54.9254|83|2.4|9000|Grande Ourse|Au milieu du manche de la casserole. Avec une bonne vue, on distingue sa voisine Alcor.
+alphard|Alphard|141.8968|-8.6586|177|50|4120|Hydre|Son nom arabe signifie la solitaire : aucune étoile brillante ne l'entoure.
+bellatrix|Bellatrix|81.2828|6.3497|250|5.8|21800|Orion|L'épaule d'Orion opposée à Bételgeuse. Une étoile bleue très chaude.
+acrux|Acrux|186.6496|-63.0991|320|7.8|24000|Croix du Sud|L'étoile la plus brillante de la Croix du Sud. Il s'agit en réalité de plusieurs étoiles.
+hadar|Hadar|210.9559|-60.3730|390|9|25000|Centaure|Avec Alpha du Centaure, elle indique la direction de la Croix du Sud.
+albireo|Albiréo|292.6803|27.9597|430|60|4300|Cygne|La tête du Cygne. Un petit télescope montre un magnifique duo, une étoile orange et une bleue. Seule l'orange est montrée.
+alnitak|Alnitak|85.1897|-1.9426|1260|20|29500|Orion|Une des trois étoiles du baudrier d'Orion, tout près de la nébuleuse de la Tête de cheval.
+tabby|Étoile de Tabby|301.5644|44.4569|1470|1.58|6750|Cygne|Sa lumière baisse de façon étrange. L'explication la plus probable est un nuage de poussière, pas des extraterrestres.
+vycma|VY Canis Majoris|110.7430|-25.7675|3900|1420|3490|Grand Chien|Une hypergéante rouge. À la place du Soleil, elle dépasserait l'orbite de Jupiter.

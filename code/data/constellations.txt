@@ -1,0 +1,89 @@
+# abr|nom|AD_deg|dec|texte
+And|Andromède|12|38|La princesse enchaînée. On y trouve la galaxie d'Andromède.
+Ant|Machine pneumatique|152|-33|
+Aps|Oiseau de paradis|242|-76|
+Aql|Aigle|295|4|L'aigle de Zeus. Son étoile Altaïr forme un coin du Triangle d'été.
+Aqr|Verseau|334|-10|Le porteur d'eau du zodiaque.
+Ara|Autel|262|-55|
+Ari|Bélier|40|21|Le bélier à la Toison d'or, constellation du zodiaque.
+Aur|Cocher|91|42|Un grand pentagone d'hiver dominé par la brillante Capella.
+Boo|Bouvier|221|31|Un cerf-volant dont la pointe est l'étoile orange Arcturus.
+CMa|Grand Chien|102|-22|Le chien d'Orion, avec Sirius, l'étoile la plus brillante du ciel nocturne.
+CMi|Petit Chien|114|6|Deux étoiles principales, dont Procyon.
+CVn|Chiens de chasse|196|40|On y trouve la galaxie du Tourbillon.
+Cae|Burin|70|-38|
+Cam|Girafe|88|70|
+Cap|Capricorne|315|-18|La chèvre à queue de poisson, constellation du zodiaque.
+Car|Carène|130|-63|La coque du navire Argo, avec la brillante Canopus.
+Cas|Cassiopée|15|62|Un W facile à repérer, presque toujours visible depuis la France. Il aide à trouver l'étoile polaire.
+Cen|Centaure|196|-47|La constellation de nos plus proches voisines stellaires.
+Cep|Céphée|340|71|Le roi, époux de Cassiopée. Sa forme évoque une maison.
+Cet|Baleine|25|-7|Le monstre marin du mythe d'Andromède.
+Cha|Caméléon|160|-79|
+Cir|Compas|219|-63|
+Cnc|Cancer|130|20|Constellation discrète du zodiaque, qui abrite l'amas de la Crèche.
+Col|Colombe|88|-35|
+Com|Chevelure de Bérénice|192|23|
+CrA|Couronne australe|279|-41|
+CrB|Couronne boréale|238|33|Un bel arc de cercle d'étoiles, près du Bouvier.
+Crt|Coupe|171|-16|
+Cru|Croix du Sud|187|-60|La plus petite constellation du ciel. Elle aide à trouver le sud.
+Crv|Corbeau|186|-18|
+Cyg|Cygne|308|42|Un oiseau en vol dans la Voie lactée, avec Deneb pour queue.
+Del|Dauphin|310|12|Un petit losange suivi d'une queue.
+Dor|Dorade|79|-60|Elle abrite une grande partie du Grand Nuage de Magellan.
+Dra|Dragon|255|66|Il s'enroule autour de la Petite Ourse.
+Equ|Petit Cheval|318|8|
+Eri|Éridan|50|-29|Un long fleuve céleste qui s'achève à l'étoile Achernar.
+For|Fourneau|42|-32|
+Gem|Gémeaux|106|23|Les jumeaux Castor et Pollux, constellation du zodiaque.
+Gru|Grue|337|-46|
+Her|Hercule|261|28|Le héros de la mythologie. On y trouve le grand amas M13.
+Hor|Horloge|49|-53|
+Hya|Hydre|174|-14|La plus vaste des 88 constellations.
+Hyi|Hydre mâle|35|-70|
+Ind|Indien|329|-60|
+LMi|Petit Lion|154|32|
+Lac|Lézard|337|46|
+Leo|Lion|160|14|Sa tête dessine un point d'interrogation à l'envers. Constellation du zodiaque.
+Lep|Lièvre|84|-19|
+Lib|Balance|228|-15|La seule constellation du zodiaque qui représente un objet.
+Lup|Loup|228|-43|
+Lyn|Lynx|120|47|
+Lyr|Lyre|283|37|La lyre d'Orphée, avec Véga, une des étoiles les plus brillantes du ciel.
+Men|Table|82|-77|
+Mic|Microscope|314|-36|
+Mon|Licorne|106|0|
+Mus|Mouche|189|-70|
+Nor|Règle|239|-51|
+Oct|Octant|339|-82|Elle contient le pôle Sud céleste.
+Oph|Ophiuchus|261|-8|Le porteur du serpent. Le Soleil la traverse en décembre, mais elle n'est pas un signe du zodiaque.
+Ori|Orion|83|6|Le chasseur, reconnaissable aux trois étoiles alignées de son baudrier. Bételgeuse est rouge, Rigel est bleue.
+Pav|Paon|294|-66|
+Peg|Pégase|340|19|Le cheval ailé, dont le Grand Carré domine le ciel d'automne.
+Per|Persée|52|45|Le héros qui sauva Andromède. L'étoile Algol y marque l'œil de Méduse.
+Phe|Phénix|14|-49|
+Pic|Peintre|86|-54|
+PsA|Poisson austral|334|-31|
+Psc|Poissons|7|14|Deux poissons reliés par un ruban, constellation du zodiaque.
+Pup|Poupe|109|-31|
+Pyx|Boussole|134|-27|
+Ret|Réticule|59|-60|
+Scl|Sculpteur|7|-32|
+Sco|Scorpion|253|-27|Une vraie forme de scorpion avec un cœur rouge, Antarès. Constellation du zodiaque.
+Sct|Écu de Sobieski|280|-10|
+Ser|Serpent|238|11|La seule constellation coupée en deux morceaux.
+Sex|Sextant|154|-3|
+Sge|Flèche|295|18|
+Sgr|Sagittaire|286|-28|Sa forme de théière indique la direction du centre de la Voie lactée.
+Tau|Taureau|71|15|Le taureau du zodiaque, avec l'œil rouge Aldébaran et l'amas des Pléiades.
+Tel|Télescope|290|-51|
+TrA|Triangle austral|241|-65|
+Tri|Triangle|33|31|On y trouve la galaxie du Triangle.
+Tuc|Toucan|356|-66|
+UMa|Grande Ourse|170|51|Elle contient la Grande Casserole. Prolongez cinq fois le bord de la casserole pour trouver l'étoile polaire.
+UMi|Petite Ourse|225|78|Au bout de sa queue brille Polaris, l'étoile polaire.
+Vel|Voiles|144|-47|
+Vir|Vierge|201|-4|La plus grande constellation du zodiaque, avec l'étoile Spica.
+Vol|Poisson volant|117|-70|
+Vul|Petit Renard|304|24|

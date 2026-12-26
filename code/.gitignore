@@ -1,0 +1,10 @@
+.godot/
+build/
+captures/
+android/
+*.keystore
+export_credentials.cfg
+sources/
+outils_dl/
+livraison/
+sauvegardes/

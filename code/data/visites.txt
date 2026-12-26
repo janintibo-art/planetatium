@@ -1,0 +1,7 @@
+# id|nom|etapes
+v_decouverte|Découverte de l'Univers|soleil,mercure,venus,terre,l_everest,lune,l_apollo11,mars,l_olympus,jupiter,l_grs,io,europe,saturne,encelade,titan,uranus,neptune,triton,pluton,Ori,betelgeuse,orion_n,pleiades,sgra,voielactee,andromede,terre
+v_explorateurs|Sur les pas des explorateurs|l_apollo11,l_apollo17,l_change4,l_jezero,l_gale,eros,bennu,ryugu,tchouri,l_huygens,l_tombaugh,arrokoth,voyager1
+v_vie|À la recherche de la vie|terre,l_corail,mars,l_jezero,europe,l_conamara,encelade,l_tigre,titan,l_kraken,proximab,trappist1e,k218b
+v_etoiles|Vie et mort des étoiles|orion_n,aigle,pleiades,soleil,sirius,betelgeuse,lyre_n,helice,crabe,dentelles,cygnusx1,sgra
+v_records|Les records de l'Univers|venus,jupiter,l_olympus,l_marineris,io,ganymede,halley,voyager1,vycma,ton618,andromede
+v_hiver|Le ciel d'hiver|Ori,betelgeuse,rigel,orion_n,Tau,aldebaran,pleiades,Gem,castor,CMa,sirius

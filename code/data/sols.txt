@@ -1,0 +1,13 @@
+# id|nom|latitude|longitude_est|infos|texte
+s_paris|Paris|48.86|2.35|Pays: France|Cassiopée et la Grande Ourse y restent visibles toute l'année.
+s_marseille|Marseille|43.30|5.37|Pays: France|Un ciel un peu plus au sud, où Orion monte plus haut en hiver.
+s_bruxelles|Bruxelles|50.85|4.35|Pays: Belgique|Les nuits d'hiver y sont longues, idéales pour observer.
+s_geneve|Genève|46.20|6.14|Pays: Suisse|Deux astronomes de Genève, Michel Mayor et Didier Queloz, ont annoncé en 1995 la première exoplanète autour d'une étoile semblable au Soleil.
+s_montreal|Montréal|45.50|-73.57|Pays: Canada|Le ciel y est presque le même qu'en France, mais il se lève environ six heures plus tard.
+s_dakar|Dakar|14.72|-17.47|Pays: Sénégal|Près de l'équateur, on voit presque toutes les constellations au fil de l'année.
+s_quito|Quito|-0.18|-78.47|Pays: Équateur|Sur l'équateur, les étoiles montent tout droit et aucune constellation n'est invisible toute l'année.
+s_reunion|Saint-Denis de La Réunion|-20.88|55.45|Pays: France|Dans l'hémisphère Sud, Orion apparaît la tête en bas.
+s_tahiti|Papeete|-17.54|-149.57|Pays: Polynésie française|Les navigateurs polynésiens traversaient le Pacifique en se guidant avec ces étoiles.
+s_atacama|Désert d'Atacama|-24.63|-70.40|Pays: Chili|Un des ciels les plus purs du monde. De très grands télescopes y sont installés.
+s_sydney|Sydney|-33.87|151.21|Pays: Australie|La Croix du Sud y est visible toute l'année, mais jamais l'étoile polaire.
+s_polenord|Pôle Nord|89.9|0|Océan: Arctique|L'étoile polaire est juste au-dessus de la tête et les étoiles tournent sans jamais se coucher.

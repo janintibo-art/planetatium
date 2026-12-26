@@ -4,17 +4,28 @@ Un planétarium interactif et éducatif, en français. Voyage dans l'Univers, zo
 
 ![Saturne vue depuis la surface d'Encelade](captures/encelade.jpg)
 
-## Télécharger pour Android
+## Télécharger
 
-**[Télécharger l'APK (195 Mo)](https://github.com/janintibo-art/planetatium/releases/latest/download/Planetatium_Android.apk)**
+| Version | Fichier | État |
+|---|---|---|
+| **Android** | [Planetatium_Android.apk (195 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Android.apk) | Essayée sur un téléphone |
+| **PC, ultra HD** | [planetatium_pc_v5.zip (1,1 Go)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_v5.zip) | Essayée sur PC |
+| **PC VR** | [planetatium_pc_vr_v5.zip (228 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_vr_v5.zip) | Version de test, pas encore essayée dans un casque |
+| **Quest 3** | [Planetatium_Quest3.apk (194 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Quest3.apk) | Version de test, pas encore essayée dans un casque |
 
-1. Ouvre ce lien sur ton téléphone et attends la fin du téléchargement.
-2. Touche le fichier téléchargé.
-3. Android demande d'autoriser l'installation depuis ton navigateur : accepte, puis touche « Installer ».
+Si quelque chose ne va pas, signale-le dans l'onglet [Issues](https://github.com/janintibo-art/planetatium/issues).
 
-Il faut Android 7 ou plus récent et un processeur ARM 64 bits, comme sur presque tous les téléphones récents.
+### Android
 
-> Le jeu a été essayé avec succès sur un premier téléphone Android. Si quelque chose ne va pas, signale-le dans l'onglet [Issues](https://github.com/janintibo-art/planetatium/issues).
+Il faut Android 7 ou plus récent et un processeur ARM 64 bits, comme sur presque tous les téléphones récents. Ouvre le lien sur ton téléphone, puis touche le fichier téléchargé. Android demande d'autoriser l'installation depuis ton navigateur : accepte, puis touche « Installer ».
+
+### PC et PC VR
+
+Il faut Windows 64 bits et une carte graphique compatible Vulkan. Décompresse tout le fichier zip, puis lance `Planetatium.exe` ou `Planetatium_VR.exe`. Garde le fichier `.pck` à côté du programme. Windows peut afficher un avertissement, car le programme n'a pas de signature payante. Pour la VR, il faut un casque compatible OpenXR, déjà connecté au PC.
+
+### Quest 3
+
+Active le mode développeur du casque, puis installe l'APK avec un outil comme SideQuest. Le jeu apparaît ensuite dans les applications de sources inconnues.
 
 ## Ce qu'on peut y faire
 
@@ -25,7 +36,7 @@ Il faut Android 7 ou plus récent et un processeur ARM 64 bits, comme sur presqu
 - Comparer la taille des planètes, des lunes et des étoiles
 - Suivre des visites guidées, répondre au quiz et gagner des médailles
 
-L'application ne demande aucune autorisation d'accès au téléphone et ne se connecte pas à Internet.
+Sur Android, l'application ne demande aucune autorisation d'accès au téléphone et ne se connecte pas à Internet.
 
 | | |
 |---|---|
@@ -37,6 +48,10 @@ L'application ne demande aucune autorisation d'accès au téléphone et ne se co
 Les positions des planètes, de la Lune et des étoiles sont calculées à partir de données scientifiques. Celles des petites lunes sont approchées. Le relief des paysages au sol, les exoplanètes, les nébuleuses et les trous noirs sont des vues d'artiste.
 
 **Ne regarde jamais le vrai Soleil sans lunettes spéciales pour éclipse.**
+
+## Code source
+
+Le projet est dans le dossier [code](code). Il s'ouvre avec [Godot 4.8](https://godotengine.org). Pour fabriquer la version Quest 3, ajoute le module [Godot OpenXR Vendors 5.2.1](https://github.com/GodotVR/godot_openxr_vendors/releases) dans `code/addons`. Pour les versions Android, il faut aussi installer le modèle de compilation Android de Godot et utiliser ta propre clé de signature.
 
 ## Sources
 

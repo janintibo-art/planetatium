@@ -1,0 +1,30 @@
+# question|bonne reponse|fausse|fausse|fausse|explication|destination
+Quelle planète est la plus chaude ?|Vénus|Mercure|Mars|Jupiter|Son effet de serre maintient environ 465 °C, plus que sur Mercure.|venus
+Quelle est la plus grande planète du Système solaire ?|Jupiter|Saturne|Neptune|Uranus|Elle est plus massive que toutes les autres planètes réunies.|jupiter
+Combien de temps met la lumière du Soleil pour arriver sur Terre ?|Environ 8 minutes|Environ 8 secondes|Environ 8 heures|Elle est instantanée|La lumière parcourt 300 000 km chaque seconde.|soleil
+Quelle est la plus grande lune du Système solaire ?|Ganymède|La Lune|Titan|Europe|Elle dépasse même la planète Mercure en taille.|ganymede
+Où se trouve Olympus Mons ?|Sur Mars|Sur Vénus|Sur la Lune|Sur Io|C'est le plus grand volcan connu, haut d'environ 22 km.|l_olympus
+Quelle lune a une atmosphère épaisse ?|Titan|La Lune|Callisto|Mimas|Elle est surtout faite d'azote, comme l'air de la Terre.|titan
+Quel monde est le plus volcanique ?|Io|La Terre|Vénus|Triton|La gravité de Jupiter la pétrit et la chauffe.|io
+Quelle planète tourne couchée sur le côté ?|Uranus|Neptune|Saturne|Mars|Son axe est incliné d'environ 98 degrés.|uranus
+Quelle est l'étoile la plus proche du Soleil ?|Proxima du Centaure|Sirius|Polaris|Véga|Elle se trouve à 4,2 années-lumière.|proxima
+Quelle étoile indique le nord ?|Polaris|Sirius|Bételgeuse|Antarès|Elle est presque au-dessus du pôle Nord de la Terre.|polaris
+Quelle étoile est la plus brillante de notre nuit ?|Sirius|Polaris|Rigel|Véga|Elle est brillante surtout parce qu'elle est proche.|sirius
+Quelle mission a posé les premiers humains sur la Lune ?|Apollo 11|Apollo 8|Apollo 17|Gemini 4|C'était en juillet 1969.|l_apollo11
+Qu'est-ce qu'une année-lumière ?|Une distance|Une durée|Une vitesse|Une luminosité|C'est le chemin parcouru par la lumière en un an, soit environ 9 500 milliards de km.|terre
+Quelle galaxie spirale géante est la plus proche de la nôtre ?|Andromède|Le Tourbillon|Le Sombrero|Le Moulinet|Elle est à environ 2,5 millions d'années-lumière.|andromede
+Que trouve-t-on au centre de la Voie lactée ?|Un trou noir géant|Le Soleil|Une planète|Rien du tout|Sagittarius A* pèse environ 4 millions de Soleils.|sgra
+De quoi sont faits surtout les anneaux de Saturne ?|De glace|De métal|De gaz|De lave|Ce sont des morceaux de glace, avec un peu de roche.|saturne
+Combien existe-t-il de constellations officielles ?|88|12|48|150|Elles couvrent tout le ciel, sans trou.|Ori
+De quelle couleur sont les étoiles les plus chaudes ?|Bleues|Rouges|Orange|Jaunes|Les étoiles rouges sont les plus froides.|rigel
+Quelle planète naine a une plaine en forme de cœur ?|Pluton|Cérès|Éris|Haumea|La sonde New Horizons l'a photographiée en 2015.|l_tombaugh
+Quelle comète revient environ tous les 76 ans ?|Halley|Tchouri|Hale-Bopp|Encke|Son prochain passage est prévu en 2061.|halley
+Quel engin est le plus loin de la Terre ?|Voyager 1|Hubble|James-Webb|Curiosity|Il a été lancé en 1977 et voyage encore.|voyager1
+Quelle lune crache des geysers d'eau au pôle Sud ?|Encelade|Mimas|Rhéa|Phobos|Un océan se cache sous sa glace.|encelade
+Quelle lune tourne à l'envers autour de sa planète ?|Triton|La Lune|Europe|Titan|Neptune l'a sans doute capturée.|triton
+Que restera-t-il du Soleil à la fin de sa vie ?|Une naine blanche|Un trou noir|Une géante bleue|Une galaxie|Il n'est pas assez massif pour devenir un trou noir.|soleil
+Combien de planètes compte le système TRAPPIST-1 ?|Sept|Deux|Quatre|Douze|Elles sont toutes rocheuses et proches de la taille de la Terre.|trappist1e
+Où la sonde Huygens s'est-elle posée en 2005 ?|Sur Titan|Sur Mars|Sur Europe|Sur Vénus|C'est l'atterrissage le plus lointain jamais réussi.|titan
+Pourquoi la Lune devient-elle rouge pendant une éclipse totale de Lune ?|La lumière traverse l'atmosphère de la Terre|Elle chauffe|Mars l'éclaire|Elle s'approche du Soleil|L'atmosphère de la Terre filtre la lumière du Soleil et ne laisse surtout passer que le rouge vers la Lune.|e_l2029
+Où est la Lune pendant une éclipse de Soleil ?|Entre la Terre et le Soleil|Derrière la Terre|Derrière le Soleil|À côté de Mars|La Lune passe entre la Terre et le Soleil, et son ombre balaie une petite partie de la Terre.|e_2027
+Comment appelle-t-on une éclipse où il reste un anneau de Soleil ?|Une éclipse annulaire|Une éclipse lunaire|Une éclipse polaire|Une éclipse totale|La Lune est alors trop loin de la Terre pour cacher tout le Soleil.|e_2023

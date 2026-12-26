@@ -1,3 +1,5 @@
 .gdignore
 notes.txt
 *.apk
+envoi/
+essai/

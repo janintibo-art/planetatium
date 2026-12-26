@@ -1,0 +1,40 @@
+# id|nom|astre|latitude|longitude_est|distance_rayons|infos|texte
+l_apollo11|Site d'Apollo 11|lune|0.674|23.473|1.25|Mission: Apollo 11;Date: juillet 1969;Équipage: Armstrong, Aldrin, Collins|Ici, dans la mer de la Tranquillité, des humains ont marché pour la première fois sur un autre monde. L'engin est trop petit pour être visible sur cette carte.
+l_apollo17|Site d'Apollo 17|lune|20.19|30.77|1.25|Mission: Apollo 17;Date: décembre 1972|Le dernier endroit où des humains ont marché sur la Lune au XXe siècle, dans la vallée de Taurus-Littrow.
+l_tycho|Cratère Tycho|lune|-43.3|-11.4|1.35|Diamètre: 85 km;Âge: environ 108 millions d'années|Un cratère jeune dont les rayons clairs s'étendent sur une grande partie de la face visible.
+l_copernic|Cratère Copernic|lune|9.6|-20.1|1.3|Diamètre: 93 km;Âge: environ 800 millions d'années|Un grand cratère aux parois en terrasses, visible avec des jumelles.
+l_pluies|Mer des Pluies|lune|32.8|-15.6|1.7|Diamètre: environ 1 150 km|Une plaine de lave refroidie dans le bassin creusé par un énorme impact.
+l_aitken|Bassin Pôle Sud-Aitken|lune|-53|-169|2.0|Diamètre: environ 2 500 km;Face: cachée|Un des plus grands cratères d'impact connus du Système solaire.
+l_change4|Site de Chang'e 4|lune|-45.46|177.6|1.3|Mission: Chang'e 4 (Chine);Date: 3 janvier 2019|Le premier atterrissage réussi sur la face cachée de la Lune.
+l_olympus|Olympus Mons|mars|18.65|-133.8|1.45|Hauteur: environ 22 km;Diamètre: environ 600 km|Le plus grand volcan connu du Système solaire, plus de deux fois plus haut que l'Everest.
+l_marineris|Valles Marineris|mars|-13.9|-65|1.7|Longueur: environ 4 000 km;Profondeur: jusqu'à 7 km|Un réseau de canyons si long qu'il traverserait l'Europe d'un bout à l'autre.
+l_jezero|Cratère Jezero|mars|18.4|77.6|1.25|Diamètre: 45 km;Rover: Perseverance (2021)|Un ancien lac. Le rover Perseverance y cherche des traces de vie passée.
+l_gale|Cratère Gale|mars|-5.4|137.8|1.25|Diamètre: 154 km;Rover: Curiosity (2012)|Curiosity y a montré que de l'eau douce a existé longtemps sur Mars.
+l_hellas|Bassin Hellas|mars|-42.4|70.5|1.8|Diamètre: environ 2 300 km;Profondeur: plus de 7 km|Un des plus grands cratères d'impact du Système solaire, et le point le plus bas de Mars.
+l_polenord|Calotte polaire nord|mars|86|0|1.8|Diamètre: environ 1 000 km;Matière: glace d'eau|L'hiver, une couche de glace carbonique recouvre cette calotte de glace d'eau.
+l_caloris|Bassin Caloris|mercure|30.5|170.2|1.9|Diamètre: environ 1 550 km|L'impact fut si violent qu'un terrain chaotique s'est formé exactement de l'autre côté de la planète.
+l_everest|Mont Everest|terre|27.99|86.93|1.25|Altitude: 8 849 m;Chaîne: Himalaya|Le plus haut sommet de la Terre, né de la collision entre l'Inde et l'Asie.
+l_paris|Paris|terre|48.86|2.35|1.25|Pays: France|Du côté nuit, les lumières des villes dessinent la carte des populations humaines.
+l_canyon|Grand Canyon|terre|36.1|-112.1|1.2|Longueur: 446 km;Profondeur: jusqu'à 1,8 km|Le fleuve Colorado y a mis à nu près de deux milliards d'années d'histoire de la Terre.
+l_amazonie|Amazonie|terre|-3.1|-62|1.5|Surface: environ 5,5 millions de km²|La plus grande forêt tropicale du monde abrite une part immense des espèces vivantes.
+l_sahara|Sahara|terre|23|10|1.6|Surface: environ 9 millions de km²|Le plus grand désert chaud du monde. Il y a quelques milliers d'années, il était vert.
+l_corail|Grande Barrière de corail|terre|-18.3|147.7|1.25|Longueur: plus de 2 300 km;Pays: Australie|La plus grande structure construite par des êtres vivants, menacée par le réchauffement des océans.
+l_mariannes|Fosse des Mariannes|terre|11.35|142.2|1.35|Profondeur: environ 11 000 m|L'endroit le plus profond des océans. L'Everest y serait entièrement englouti.
+l_antarctique|Antarctique|terre|-85|45|1.9|Surface: 14 millions de km²;Glace: jusqu'à 4,8 km d'épaisseur|Ce continent retient environ 60 % de l'eau douce de la planète.
+l_grs|Grande Tache rouge|jupiter|-19|-48|1.6|Largeur: environ 16 000 km;Type: tempête|Une tempête plus large que la Terre, observée depuis au moins le XIXe siècle. Elle rétrécit peu à peu.
+l_pele|Pélé|io|-18.7|104.7|1.6|Type: volcan;Panache: jusqu'à 300 km de haut|Ses retombées de soufre dessinent un immense anneau rouge.
+l_loki|Loki Patera|io|13|51.2|1.5|Diamètre: environ 200 km;Type: lac de lave|Le plus puissant volcan d'Io, sans doute un gigantesque lac de lave.
+l_conamara|Chaos de Conamara|europe|9.7|87.3|1.4|Type: glace brisée|Des blocs de glace y ont dérivé puis regelé, un indice de la présence d'un océan en dessous.
+l_pwyll|Cratère Pwyll|europe|-25.2|88.6|1.4|Diamètre: environ 26 km|Un cratère jeune entouré de rayons de glace claire projetée sur plus de 1 000 km.
+l_galileo|Galileo Regio|ganymede|35.6|-137.6|1.8|Largeur: environ 3 200 km|Une vaste plaine sombre et très ancienne à la surface de Ganymède.
+l_valhalla|Bassin Valhalla|callisto|14.7|-56|1.9|Diamètre: environ 3 800 km|Un impact géant entouré d'anneaux concentriques, comme des ronds dans l'eau.
+l_tombaugh|Région Tombaugh|pluton|22|177|1.9|Largeur: environ 1 600 km;Glace: azote|Le célèbre cœur de Pluton. Sa moitié ouest est un glacier d'azote qui se renouvelle sans cesse.
+l_occator|Cratère Occator|ceres|19.8|-120.7|1.5|Diamètre: 92 km;Taches: sels brillants|Ses taches éclatantes sont des dépôts de sel laissés par de l'eau salée remontée des profondeurs.
+l_rheasilvia|Bassin Rheasilvia|vesta|-72|-59|2.0|Diamètre: environ 500 km;Pic central: plus de 20 km de haut|L'impact a arraché tant de roche que des météorites venues de Vesta sont tombées sur Terre.
+l_stickney|Cratère Stickney|phobos|1|-49|1.9|Diamètre: 9 km|Un cratère énorme pour une lune de 22 km. Il porte le nom de jeune fille d'Angeline Hall, qui encouragea son mari à chercher les lunes de Mars.
+l_ulysse|Cratère Ulysse (Odysseus)|tethys|32.8|-128.9|2.0|Diamètre: environ 445 km|Il couvre une bonne partie de Téthys. En proportion, c'est l'un des plus grands cratères connus.
+l_tigre|Rayures de tigre|encelade|-82|0|1.8|Longueur: environ 130 km;Type: fractures|De ces quatre grandes fissures jaillissent des geysers d'eau et de glace qui alimentent l'anneau E de Saturne.
+l_huygens|Site de Huygens|titan|-10.3|167.7|1.5|Date: 14 janvier 2005;Sonde: Huygens (Europe)|L'atterrissage le plus lointain jamais réussi. La sonde a photographié des galets de glace arrondis. La carte vient d'images infrarouges : à l'œil, la brume cache le sol.
+l_kraken|Kraken Mare|titan|73|38|1.8|Longueur: environ 1 200 km;Contenu: méthane et éthane liquides|La plus grande mer de Titan. On n'y trouve pas d'eau, mais des hydrocarbures liquides.
+l_crete|Crête équatoriale|japet|0|-100|1.6|Hauteur: jusqu'à 20 km;Longueur: environ 1 300 km|Cette chaîne de montagnes suit presque exactement l'équateur et donne à Japet l'air d'une noix.
+l_mordor|Mordor Macula|charon|80|60|1.9|Diamètre: environ 450 km|Une tache sombre et rougeâtre au pôle Nord, colorée par du gaz échappé de Pluton.
