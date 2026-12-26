@@ -14,7 +14,7 @@ Un planétarium interactif et éducatif, en français. Voyage dans l'Univers, zo
 
 Il faut Android 7 ou plus récent et un processeur ARM 64 bits, comme sur presque tous les téléphones récents.
 
-> Version de test : elle n'a pas encore été essayée sur un vrai téléphone. Si quelque chose ne va pas, signale-le dans l'onglet [Issues](https://github.com/janintibo-art/planetatium/issues).
+> Le jeu a été essayé avec succès sur un premier téléphone Android. Si quelque chose ne va pas, signale-le dans l'onglet [Issues](https://github.com/janintibo-art/planetatium/issues).
 
 ## Ce qu'on peut y faire
 
