@@ -5,3 +5,11 @@ v_vie|À la recherche de la vie|terre,l_corail,mars,l_jezero,europe,l_conamara,e
 v_etoiles|Vie et mort des étoiles|orion_n,aigle,pleiades,soleil,sirius,betelgeuse,lyre_n,helice,crabe,dentelles,cygnusx1,sgra
 v_records|Les records de l'Univers|venus,jupiter,l_olympus,l_marineris,io,ganymede,halley,voyager1,vycma,ton618,andromede
 v_hiver|Le ciel d'hiver|Ori,betelgeuse,rigel,orion_n,Tau,aldebaran,pleiades,Gem,castor,CMa,sirius
+v_lune|Le grand tour de la Lune|lune,l_apollo11,l_apollo15,l_apollo16,l_serenite,l_crises,l_tycho,l_copernic,l_platon,l_aristarque,l_orientale,l_change6,l_tsiolkovski,l_chandrayaan
+v_mars|Le grand tour de Mars|mars,l_olympus,l_tharsis,l_noctis,l_marineris,l_argyre,l_visage,l_opportunity,l_hellas,l_syrtis,l_jezero,l_gale,l_insight,l_korolev,l_polenord
+v_printemps|Le ciel de printemps|UMa,dubhe,alioth,mizar,Boo,arcturus,Leo,regulus,m66,Vir,spica,Com,oeilnoir
+v_ete|Le ciel d'été|Lyr,vega,lyre_n,Cyg,deneb,albireo,amerique,Aql,altair,Sco,antares,m4,Sgr,lagune,sgra
+v_automne|Le ciel d'automne|Peg,enif,And,alpheratz,andromede,almach,Cas,schedar,cassa,Per,mirfak,algol,PsA,fomalhaut
+v_sud|Les merveilles du ciel austral|Cru,acrux,gacrux,bijoux,Cen,rigilkent,omega,centaurusa,Car,canopus,carene_n,gnuage,tarentule,pnuage,toucan47
+v_exo|Mondes étranges|peg51b,osiris,kelt9b,wasp76b,tres2b,cancrie,gj367b,hd189733b,wasp17b,kepler16b,hr8799b,pds70b,trappist1e
+v_asteroides|Astéroïdes et comètes|ceres,vesta,psyche,ida,dactyle,eros,apophis,bennu,ryugu,didymos,dimorphos,chariklo,tchouri,halley,halebopp

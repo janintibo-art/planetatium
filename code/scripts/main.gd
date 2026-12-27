@@ -679,7 +679,7 @@ func essais() -> void:
 		if absf(l-1.0) > 1e-4 or hs > -11.0 or absf(pn-rad_to_deg(sols[id].lat)) > .3: err += 1; print("ERREUR sol ", id, " soleil ", hs, " pole ", pn)
 		if id == "s_paris": print("Paris : polaris a ", snappedf(rad_to_deg(asin(u.par_id["polaris"].dir_ciel.dot(pz))),.1), " deg, soleil ", snappedf(hs,.1), ", attente ", snappedf(jd_retour*24.0,.1), " h")
 	u.jd = 2448724.5-59.0/86400.0; var ml := u.lune_calcul(2448724.5-2451545.0); print("Lune, exemple de Meeus (133.162655 -3.229126 368409.7) : ", snappedf(rad_to_deg(fposmod(ml[3],TAU)),.00001), " ", snappedf(rad_to_deg(ml[4]),.00001), " ", snappedf(ml[5],.1))
-	var av := Time.get_unix_time_from_system()/86400.0+2440587.5; u.jd = av
+	var av := Time.get_unix_time_from_system()/86400.0+2440587.5; jd_retour = 0.0; u.jd = av # la derniere ville avait avance l'heure
 	for id in eclipses:
 		aller(id, true); await get_tree().process_frame; n += 1; var e: Dictionary = eclipses[id]; var jm: float = e.jdm; var mx := mesurer(jm, e.solaire); var hx := rad_to_deg(asin(dir_vers(mx.s if e.solaire else mx.l).dot(repere_sol().y))); var du := 0
 		for k in range(-6000,6000): 

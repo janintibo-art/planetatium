@@ -28,3 +28,33 @@ Où la sonde Huygens s'est-elle posée en 2005 ?|Sur Titan|Sur Mars|Sur Europe|S
 Pourquoi la Lune devient-elle rouge pendant une éclipse totale de Lune ?|La lumière traverse l'atmosphère de la Terre|Elle chauffe|Mars l'éclaire|Elle s'approche du Soleil|L'atmosphère de la Terre filtre la lumière du Soleil et ne laisse surtout passer que le rouge vers la Lune.|e_l2029
 Où est la Lune pendant une éclipse de Soleil ?|Entre la Terre et le Soleil|Derrière la Terre|Derrière le Soleil|À côté de Mars|La Lune passe entre la Terre et le Soleil, et son ombre balaie une petite partie de la Terre.|e_2027
 Comment appelle-t-on une éclipse où il reste un anneau de Soleil ?|Une éclipse annulaire|Une éclipse lunaire|Une éclipse polaire|Une éclipse totale|La Lune est alors trop loin de la Terre pour cacher tout le Soleil.|e_2023
+Que s'est-il passé sur Dimorphos en 2022 ?|Une sonde l'a percuté exprès|Un humain y a marché|Un volcan y est entré en éruption|Il est tombé sur Terre|La mission DART a montré que l'on peut dévier un petit astéroïde.|dimorphos
+Que fera l'astéroïde Apophis en avril 2029 ?|Il passera près de la Terre|Il tombera sur la Lune|Il quittera le Système solaire|Il deviendra une planète|Il passera à environ 32 000 km de la surface, sans nous toucher.|apophis
+De quoi l'astéroïde Psyché est-il riche ?|De métal|De bois|De glace d'eau|De pétrole|Il pourrait être un morceau du cœur d'une ancienne petite planète.|psyche
+De quoi sont faites les mers de la Lune ?|De lave refroidie|D'eau salée|De glace|De sable mouillé|Les astronomes d'autrefois croyaient voir de l'eau, mais ce sont des plaines de lave.|l_tempetes
+D'où viennent les roches rapportées par Chang'e 6 ?|De la face cachée de la Lune|De Mars|D'un astéroïde|De Vénus|C'était une première, en juin 2024.|l_change6
+Quel pays s'est posé près du pôle Sud lunaire en août 2023 ?|L'Inde|Le Brésil|Le Canada|L'Italie|La sonde s'appelait Chandrayaan-3.|l_chandrayaan
+Combien de temps le robot Opportunity a-t-il roulé sur Mars ?|14 ans|3 jours|3 mois|50 ans|Il était pourtant prévu pour trois mois seulement.|l_opportunity
+Qu'était en réalité le visage de Mars ?|Une colline et des ombres|Une statue|Un nuage|Un vaisseau|Des photos plus nettes ont montré un relief tout à fait naturel.|l_visage
+Quelle étoile indiquait le nord avant les grandes pyramides ?|Thuban|Sirius|Bételgeuse|Véga|L'axe de la Terre se balance lentement, alors l'étoile polaire change au fil des millénaires.|thuban
+À quoi servent les étoiles céphéides comme Delta Cephei ?|À mesurer les distances|À prévoir la météo|À fabriquer de l'or|À éclairer la Lune|Leur rythme révèle leur vraie puissance, donc leur distance.|deltacep
+Quelle est la première étoile dont on a publié la distance ?|61 Cygni|Polaris|Antarès|Rigel|Friedrich Bessel l'a mesurée en 1838.|cygne61
+Quel objet se cache dans la direction du Petit Renard et a été découvert par Jocelyn Bell ?|Le premier pulsar|La première comète|La première galaxie|Le premier satellite|Un pulsar est une étoile à neutrons qui tourne comme un phare.|Vul
+Quelle est la constellation la plus discrète du ciel ?|La Table|Orion|Le Scorpion|Le Lion|Elle rappelle la montagne de la Table, en Afrique du Sud.|Men
+Quel astronome a inventé des constellations d'instruments, comme le Microscope ?|Lacaille|Galilée|Einstein|Copernic|Il observait le ciel austral depuis Le Cap, vers 1750.|Mic
+Que forment les galaxies des Antennes ?|Une collision|Une étoile|Une comète|Un trou noir isolé|Deux galaxies se mélangent et font naître beaucoup d'étoiles.|antennes
+Pourquoi la nébuleuse de la Bulle est-elle ronde ?|Le vent d'une étoile la gonfle|C'est une planète|Elle est remplie d'eau|Elle tourne très vite|Une seule étoile très chaude souffle cette bulle de gaz.|bulle
+Quelle exoplanète est plus noire que du charbon ?|TrES-2 b|Proxima b|K2-18 b|Kepler-22 b|Elle renvoie moins de 1 % de la lumière qu'elle reçoit.|tres2b
+Qu'est-ce qui pourrait pleuvoir sur WASP-76 b ?|Du fer|Du lait|De la neige|Du sel|Le fer s'évapore du côté jour et pourrait retomber du côté nuit.|wasp76b
+Combien de temps dure une année sur GJ 367 b ?|Moins de 8 heures|Un mois|Un an|Cent ans|Elle tourne tout près de son étoile.|gj367b
+Quelle lune de Saturne a la forme d'une soucoupe volante ?|Atlas|Titan|Rhéa|Mimas|De la poussière des anneaux s'est déposée autour de son équateur.|atlas
+Quel petit astre possède des anneaux ?|Chariklo|Bennu|Phobos|Éros|On les a découverts en 2013, quand il est passé devant une étoile.|chariklo
+Quel oiseau trouve-t-on dans le ciel austral ?|Le Toucan|La Poule|Le Perroquet|Le Pingouin|Il côtoie la Grue, le Paon et le Phénix.|Tuc
+Quel célèbre navire a été partagé en trois constellations ?|L'Argo|Le Titanic|La Santa María|Le Victoria|La Carène, la Poupe et les Voiles formaient le bateau de Jason.|Pup
+Quel cratère de Mars est rempli de glace toute l'année ?|Korolev|Gale|Jezero|Victoria|Sa couche de glace d'eau mesure environ 1,8 km d'épaisseur.|l_korolev
+Quand reviendra la comète Hale-Bopp ?|Vers l'an 4400|L'année prochaine|En 2061|Jamais|Elle met environ 2 400 ans à faire le tour du Soleil.|halebopp
+Quelle galaxie a la forme d'une aiguille vue de la Terre ?|NGC 4565|Andromède|Le Triangle|Le Sombrero|On la voit exactement par la tranche.|aiguille
+Quelle ville sera plongée dans l'ombre de la Lune en juillet 2028 ?|Sydney|Paris|Montréal|Dakar|L'éclipse totale y durera près de 4 minutes.|e_2028
+Quel type d'objet est Gaia BH3 ?|Un trou noir|Une planète|Une comète|Un télescope|Il pèse environ 33 fois le Soleil et n'avale presque rien.|gaiabh3
+Quelle étoile est la géante rouge la plus proche du Soleil ?|Gacrux|Bételgeuse|Antarès|Mira|Elle se trouve à 89 années-lumière, au sommet de la Croix du Sud.|gacrux
+Comment appelle-t-on un amas comme M4 ou M22 ?|Un amas globulaire|Une nébuleuse|Un amas de galaxies|Un trou noir|Ce sont des boules de très vieilles étoiles, serrées par la gravité.|m4

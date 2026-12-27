@@ -11,3 +11,9 @@ s_tahiti|Papeete|-17.54|-149.57|Pays: Polynésie française|Les navigateurs poly
 s_atacama|Désert d'Atacama|-24.63|-70.40|Pays: Chili|Un des ciels les plus purs du monde. De très grands télescopes y sont installés.
 s_sydney|Sydney|-33.87|151.21|Pays: Australie|La Croix du Sud y est visible toute l'année, mais jamais l'étoile polaire.
 s_polenord|Pôle Nord|89.9|0|Océan: Arctique|L'étoile polaire est juste au-dessus de la tête et les étoiles tournent sans jamais se coucher.
+s_fortdefrance|Fort-de-France|14.60|-61.07|Pays: France (Martinique)|Sous les tropiques, on peut voir l'étoile polaire et la Croix du Sud dans la même nuit.
+s_noumea|Nouméa|-22.27|166.44|Pays: France (Nouvelle-Calédonie)|Les deux Nuages de Magellan, galaxies voisines de la nôtre, s'y voient à l'œil nu loin des lumières.
+s_alger|Alger|36.75|3.06|Pays: Algérie|Au sud du pays, le Sahara offre un des ciels les plus noirs du monde.
+s_lecaire|Le Caire|30.04|31.24|Pays: Égypte|Le retour de Sirius à l'aube annonçait aux anciens Égyptiens la crue du Nil.
+s_tokyo|Tokyo|35.68|139.69|Pays: Japon|Au Japon, la fête de Tanabata célèbre Véga et Altaïr, deux amoureux séparés par la Voie lactée.
+s_lecap|Le Cap|-33.92|18.42|Pays: Afrique du Sud|Lacaille y a mesuré près de 10 000 étoiles et dessiné 14 constellations entre 1751 et 1753.

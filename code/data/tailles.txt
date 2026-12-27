@@ -3,3 +3,5 @@ t_planetes|Les huit planètes|mercure,venus,terre,mars,jupiter,saturne,uranus,ne
 t_petits|Lunes et petits mondes|terre,mars,ganymede,titan,mercure,callisto,io,lune,europe,triton,pluton,charon,ceres,encelade|Ganymède et Titan dépassent la planète Mercure. Pluton est plus petite que notre Lune.
 t_soleil|Le Soleil et ses planètes|terre,neptune,saturne,jupiter,proxima,soleil|Il faudrait aligner 109 Terres pour traverser le Soleil. Proxima, l'étoile la plus proche, n'est qu'une fois et demie plus large que Jupiter.
 t_etoiles|Le Soleil face aux géantes|soleil,sirius,vega,arcturus,aldebaran,rigel,antares,betelgeuse,vycma|Le Soleil devient minuscule à côté des supergéantes. Zoome tout à gauche pour le trouver.
+t_asteroides|La Lune et les astéroïdes|lune,ceres,pallas,vesta,hygie,chariklo,psyche,mathilde|Tous les astéroïdes de la ceinture réunis pèsent bien moins lourd que notre Lune.
+t_exo|La Terre et les exoplanètes|terre,gj367b,trappist1e,lhs1140b,k218b,jupiter,osiris,wasp17b|Il existe des planètes plus petites que la Terre et d'autres bien plus larges que Jupiter. Entre la Terre et Neptune se trouve une famille absente du Système solaire.

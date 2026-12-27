@@ -38,3 +38,31 @@ albireo|Albiréo|292.6803|27.9597|430|60|4300|Cygne|La tête du Cygne. Un petit 
 alnitak|Alnitak|85.1897|-1.9426|1260|20|29500|Orion|Une des trois étoiles du baudrier d'Orion, tout près de la nébuleuse de la Tête de cheval.
 tabby|Étoile de Tabby|301.5644|44.4569|1470|1.58|6750|Cygne|Sa lumière baisse de façon étrange. L'explication la plus probable est un nuage de poussière, pas des extraterrestres.
 vycma|VY Canis Majoris|110.7430|-25.7675|3900|1420|3490|Grand Chien|Une hypergéante rouge. À la place du Soleil, elle dépasserait l'orbite de Jupiter.
+cygne61|61 Cygni|316.7247|38.7494|11.4|0.67|4450|Cygne|En 1838, Friedrich Bessel a mesuré sa distance grâce à son minuscule déplacement au fil de l'année. C'était la première fois que l'on publiait la distance d'une étoile.
+etacas|Eta Cassiopeiae|12.2762|57.8152|19.4|1.04|5900|Cassiopée|Une proche cousine du Soleil, accompagnée d'une petite étoile orangée qui en fait le tour en presque 500 ans.
+rasalhague|Rasalhague|263.7336|12.5600|48.6|2.6|8000|Ophiuchus|La tête du porteur de serpent. Elle tourne si vite sur elle-même qu'elle est aplatie comme un ballon écrasé.
+alderamin|Aldéramin|319.6449|62.5856|49|2.7|7700|Céphée|L'axe de la Terre se balance lentement comme une toupie. Vers l'an 7500, cette étoile indiquera à peu près le nord.
+hamal|Hamal|31.7934|23.4624|65.8|15|4480|Bélier|L'étoile principale du Bélier. Il y a plus de 2 000 ans, le Soleil passait près d'elle au début du printemps.
+alphecca|Alphecca, la Perle|233.6720|26.7147|75|3|9700|Couronne boréale|Le joyau de la Couronne boréale. Une petite étoile passe devant elle tous les 17 jours et baisse un peu son éclat.
+alioth|Alioth|193.5073|55.9598|82.6|4.1|9000|Grande Ourse|L'étoile la plus brillante de la Grande Ourse, dans le manche de la casserole.
+gacrux|Gacrux|187.7915|-57.1132|88.6|73|3690|Croix du Sud|Le sommet de la Croix du Sud. C'est la géante rouge la plus proche du Soleil.
+alpheratz|Alphératz|2.0969|29.0904|97|2.9|13100|Andromède|Elle appartient à Andromède, mais elle forme aussi un coin du Grand Carré de Pégase.
+alkaid|Alkaïd|206.8852|49.3133|104|3.4|15500|Grande Ourse|Le bout du manche de la Grande Casserole. Elle est beaucoup plus chaude que le Soleil.
+corcaroli|Cor Caroli|194.0069|38.3184|115|2.5|11600|Chiens de chasse|Son nom veut dire le cœur de Charles, en l'honneur d'un roi d'Angleterre. Elle possède un champ magnétique très puissant.
+dubhe|Dubhé|165.9320|61.7510|123|27|4650|Grande Ourse|Avec sa voisine Mérak, elle sert de guide : prolonge la ligne cinq fois et tu trouves l'étoile polaire.
+kochab|Kochab|222.6764|74.1555|131|42|4030|Petite Ourse|Vers l'an 1000 avant notre ère, elle était plus proche du nord que Polaris.
+eltanin|Eltanin|269.1515|51.4889|154|48|3990|Dragon|En l'observant, James Bradley a trouvé en 1728 une preuve que la Terre se déplace. Elle se rapproche de nous et deviendra très brillante dans 1,5 million d'années.
+zubeneschamali|Zubeneschamali|229.2517|-9.3829|185|4.9|12300|Balance|Son nom arabe veut dire la pince du nord : cette étoile appartenait autrefois au Scorpion. Certains observateurs la trouvent verdâtre.
+schedar|Schédar|10.1268|56.5373|228|42|4530|Cassiopée|Une géante orange, une des pointes du W de Cassiopée.
+thuban|Thuban|211.0973|64.3758|303|3.4|10100|Dragon|Elle indiquait le nord il y a environ 4 800 ans, un peu avant la construction des grandes pyramides d'Égypte.
+rasalgethi|Ras Algethi|258.6619|14.3903|360|280|3280|Hercule|Une géante rouge immense. À la place du Soleil, elle avalerait l'orbite de la Terre.
+almach|Almach|30.9748|42.3297|393|80|4250|Andromède|Dans un petit télescope, elle se sépare en une étoile dorée et une étoile bleue. C'est une des plus belles doubles du ciel.
+alcyone|Alcyone|56.8712|24.1051|403|9|12300|Taureau|La plus brillante des Pléiades. Dans la mythologie, c'est une des sept filles d'Atlas.
+adhara|Adhara|104.6565|-28.9721|405|11|22000|Grand Chien|Il y a 4,7 millions d'années, elle passait bien plus près de nous. Elle brillait alors presque autant que Vénus.
+mirfak|Mirfak|51.0807|49.8612|506|60|6350|Persée|Une supergéante entourée d'un bel amas d'étoiles, facile à voir avec des jumelles.
+gammacas|Gamma Cassiopeiae|14.1772|60.7167|549|10|25000|Cassiopée|La pointe centrale du W. Elle tourne si vite qu'elle éjecte un disque de gaz, et son éclat change sans prévenir.
+enif|Énif|326.0465|9.8750|690|200|4380|Pégase|Le museau du cheval ailé. C'est une supergéante orange très lumineuse.
+deltacep|Delta Cephei|337.2929|58.4152|865|44|5900|Céphée|Elle gonfle et dégonfle tous les 5,4 jours. Les étoiles de ce type, les céphéides, servent à mesurer la distance des galaxies.
+naos|Naos|120.8960|-40.0031|1084|17|40000|Poupe|Une des étoiles les plus chaudes visibles à l'œil nu. Elle vivra vite et finira probablement en supernova.
+alnilam|Alnilam|84.0534|-1.2019|1977|30|27000|Orion|L'étoile du milieu dans la ceinture d'Orion. C'est la plus lointaine des trois, et pourtant elle brille autant que ses voisines.
+pcygni|P Cygni|304.4467|38.0329|5300|76|19000|Cygne|En 1600, elle est apparue à l'œil nu, puis elle a presque disparu. C'est une supergéante instable qui souffle ses couches dans l'espace.

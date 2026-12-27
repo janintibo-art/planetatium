@@ -8,12 +8,12 @@ Un planétarium interactif et éducatif, en français. Voyage dans l'Univers, zo
 
 | Version | Fichier | État |
 |---|---|---|
-| **Android** | [Planetatium_Android.apk 6.2 (195 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v6.2/Planetatium_Android.apk) | Version 6.1 essayée sur un téléphone, 6.2 corrige l'affichage des fiches |
+| **Android** | [Planetatium_Android.apk 7.0 (221 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Android.apk) | Version 6.2 essayée sur un téléphone, 7.0 ajoute 167 destinations |
 | **PC, ultra HD** | [planetatium_pc_v5.zip (1,1 Go)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_v5.zip) | Essayée sur PC |
 | **PC VR** | [planetatium_pc_vr_v5.zip (228 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_vr_v5.zip) | Version de test, pas encore essayée dans un casque |
 | **Quest 3** | [Planetatium_Quest3.apk (194 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Quest3.apk) | Version de test, pas encore essayée dans un casque |
 
-Les versions PC, PC VR et Quest 3 sont en 5.0. Le mode GPS existe seulement sur Android.
+Les versions PC, PC VR et Quest 3 sont en 5.0, avec 342 destinations. Le mode GPS existe seulement sur Android.
 
 Si quelque chose ne va pas, signale-le dans l'onglet [Issues](https://github.com/janintibo-art/planetatium/issues).
 
@@ -31,10 +31,10 @@ Active le mode développeur du casque, puis installe l'APK avec un outil comme S
 
 ## Ce qu'on peut y faire
 
-- Visiter 342 destinations : planètes, lunes, étoiles, constellations, nébuleuses, galaxies, sondes
+- Visiter 509 destinations : planètes, lunes, étoiles, constellations, nébuleuses, galaxies, sondes
 - Se poser sur 12 paysages d'autres mondes et regarder leur ciel
-- Voir le ciel de ce soir depuis 12 lieux de la Terre
-- Revivre 8 vraies éclipses, depuis le sol ou depuis l'espace
+- Voir le ciel de ce soir depuis 18 lieux de la Terre
+- Revivre 13 vraies éclipses, depuis le sol ou depuis l'espace
 - Comparer la taille des planètes, des lunes et des étoiles
 - Sur Android, pointer le téléphone vers le ciel avec le **mode GPS** pour voir les étoiles et les constellations situées en face, et cacher la Terre pour voir celles sous l'horizon
 - Suivre des visites guidées, répondre au quiz et gagner des médailles
@@ -60,4 +60,4 @@ Le projet est dans le dossier [code](code). Il s'ouvre avec [Godot 4.8](https://
 
 ## Sources
 
-Cartes, étoiles et constellations viennent de Solar System Scope, de l'USGS, de la NASA, de la base HYG et de d3-celestial. Le nord magnétique vient du modèle WMM2025. Le détail et les licences sont dans [LICENCES.md](LICENCES.md).
+Cartes, étoiles et constellations viennent de Solar System Scope, de l'USGS, de la NASA, de la base HYG et de d3-celestial. Le nord magnétique vient du modèle WMM2025. Les orbites des petits astres viennent du JPL et une partie des données d'exoplanètes de la NASA Exoplanet Archive. Le détail et les licences sont dans [LICENCES.md](LICENCES.md).
