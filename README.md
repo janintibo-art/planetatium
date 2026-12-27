@@ -9,11 +9,11 @@ Un planétarium interactif et éducatif, en français. Voyage dans l'Univers, zo
 | Version | Fichier | État |
 |---|---|---|
 | **Android** | [Planetatium_Android.apk 7.0 (221 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Android.apk) | Version 6.2 essayée sur un téléphone, 7.0 ajoute 167 destinations |
-| **PC, ultra HD** | [planetatium_pc_v5.zip (1,1 Go)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_v5.zip) | Essayée sur PC |
-| **PC VR** | [planetatium_pc_vr_v5.zip (228 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_vr_v5.zip) | Version de test, pas encore essayée dans un casque |
-| **Quest 3** | [Planetatium_Quest3.apk (194 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Quest3.apk) | Version de test, pas encore essayée dans un casque |
+| **PC, ultra HD** | [planetatium_pc_v7.zip (873 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_v7.zip) | Essayée sur PC |
+| **PC VR** | [planetatium_pc_vr_v7.zip (212 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_vr_v7.zip) | Version de test, pas encore essayée dans un casque |
+| **Quest 3** | [Planetatium_Quest3.apk (212 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Quest3.apk) | Version de test, pas encore essayée dans un casque |
 
-Les versions PC, PC VR et Quest 3 sont en 5.0, avec 342 destinations. Le mode GPS existe seulement sur Android.
+Toutes les versions sont en 7.0, avec 509 destinations. Le mode GPS existe seulement sur Android.
 
 Si quelque chose ne va pas, signale-le dans l'onglet [Issues](https://github.com/janintibo-art/planetatium/issues).
 
