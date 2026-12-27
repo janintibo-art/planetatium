@@ -36,6 +36,12 @@ var bec: Button
 var bpos := Button.new()
 var annonce := Label.new()
 var monde_ici := ""
+var bgps := Button.new()
+var bvitre := Button.new()
+var defil := ScrollContainer.new() # texte de la fiche : defile quand il est trop long pour l'ecran
+var contenu := VBoxContainer.new()
+var viseur := Viseur.new()
+var avant_gps: Array = []
 
 func style(c: Color, r := 14, m := 14) -> StyleBoxFlat:
 	var s := StyleBoxFlat.new(); s.bg_color=c; s.set_corner_radius_all(r); s.set_content_margin_all(m); s.set_border_width_all(1); s.border_color=Color(.4,.6,1,.18); return s
@@ -55,11 +61,16 @@ func _ready() -> void:
 	bmenu.text = "☰  Destinations"; bmenu.position = Vector2(18,18); bmenu.custom_minimum_size = Vector2(210,54); add_child(bmenu); bmenu.pressed.connect(func(): menu.visible = not menu.visible)
 	var bf := Button.new(); bf.text = "Fiche"; bf.position = Vector2(238,18); bf.custom_minimum_size = Vector2(90,54); add_child(bf); bf.pressed.connect(func(): fiche.visible = not fiche.visible)
 	var bc := Button.new(); bc.text = "Carnet"; bc.position = Vector2(338,18); bc.custom_minimum_size = Vector2(104,54); add_child(bc); bc.pressed.connect(montrer_carnet)
+	bgps.text = "Mode GPS"; bgps.position = Vector2(452,18); bgps.custom_minimum_size = Vector2(140,54); add_child(bgps); bgps.pressed.connect(func(): main.mode_gps(not main.gps)); bgps.visible = OS.has_feature("android") and not OS.has_feature("vr") or "--gps" in OS.get_cmdline_user_args()
+	bvitre.text = "Cacher la Terre"; bvitre.position = Vector2(624,18); bvitre.custom_minimum_size = Vector2(190,54); bvitre.visible = false; add_child(bvitre); bvitre.pressed.connect(func(): main.cacher_terre(not main.u.vitre))
+	viseur.main = main; viseur.visible = false; viseur.mouse_filter = MOUSE_FILTER_IGNORE; add_child(viseur); viseur.set_anchors_and_offsets_preset(PRESET_FULL_RECT); move_child(viseur, 0)
 	fiche = PanelContainer.new(); add_child(fiche); fiche.set_anchors_and_offsets_preset(PRESET_TOP_RIGHT); fiche.offset_left=-468; fiche.offset_right=-18; fiche.offset_top=18; fiche.offset_bottom=18; fiche.custom_minimum_size = Vector2(450,0); fiche.grow_horizontal = GROW_DIRECTION_BEGIN
 	var fb := VBoxContainer.new(); fb.add_theme_constant_override("separation",8); fiche.add_child(fb)
 	titre.add_theme_font_size_override("font_size",36); titre.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART; sorte.add_theme_color_override("font_color",Color(.55,.75,1)); distl.add_theme_color_override("font_color",Color(.65,.72,.85)); distl.add_theme_font_size_override("font_size",18); distl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	infos.bbcode_enabled = true; infos.fit_content = true; infos.scroll_active = false; infos.mouse_filter = MOUSE_FILTER_IGNORE
-	for n in [titre,sorte,infos,distl]: fb.add_child(n)
+	defil.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED; defil.scroll_deadzone = 8; fb.add_child(defil); contenu.size_flags_horizontal = SIZE_EXPAND_FILL; contenu.add_theme_constant_override("separation",8); defil.add_child(contenu)
+	for n in [titre,sorte,infos]: contenu.add_child(n)
+	fb.add_child(distl)
 	bpos.text = "Se poser ici"; bpos.focus_mode = FOCUS_NONE; bpos.visible = false; bpos.pressed.connect(func(): main.visite = []; main.aller(monde_ici)); fb.add_child(bpos)
 	fb.add_child(hec); hec.visible = false; bec = bouton(hec,"Voir depuis l'espace",func(): main.voir_eclipse(main.eclipse.id, not main.eclipse.espace)); bouton(hec,"Rejouer",func(): main.voir_eclipse(main.eclipse.id, main.eclipse.espace))
 	parle.text = "Écouter la fiche"; parle.pressed.connect(ecouter); fb.add_child(parle); parle.visible = DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH)
@@ -118,12 +129,12 @@ func clic() -> void:
 	var it := arbre.get_selected()
 	if it == null: return
 	if it.get_metadata(0) == null: it.collapsed = not it.collapsed; it.deselect.call_deferred(0); return
-	main.visite = []; quiz.visible = false; main.u.voir_noms = true; main.ciel.secret = false; fiche.visible = true; main.aller(it.get_metadata(0))
+	main.visite = []; quiz.visible = false; main.u.voir_noms = true; main.ciel.secret = false; fiche.visible = not main.gps; main.aller(it.get_metadata(0)); if main.gps: menu.visible = false
 
 func remplir_fiche(n: String, s: String, inf: String, t: String) -> void:
 	bpos.visible = false; titre.text = n; sorte.text = s; var b := ""
 	for l in inf.split(";", false): var k := l.split(":", true, 1); b += "[color=#8fb4ff]%s :[/color] %s\n" % [k[0], k[1].strip_edges() if k.size() > 1 else ""]
-	infos.text = b+("\n" if b != "" else "")+t; lu = n+". "+t; fiche.set_deferred("size", Vector2(450,0))
+	infos.text = b+("\n" if b != "" else "")+t; lu = n+". "+t; defil.scroll_vertical = 0; ajuster_fiche.call_deferred()
 	if DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH): DisplayServer.tts_stop()
 
 func montrer_astre(x: Astre) -> void:
@@ -148,6 +159,13 @@ func montrer_carnet() -> void:
 
 func annoncer(t: String) -> void:
 	annonce.text = t; var w := create_tween(); w.tween_property(annonce, "modulate:a", 1.0, .4); w.tween_interval(3.5); w.tween_property(annonce, "modulate:a", 0.0, .8)
+
+func montrer_gps(v: bool) -> void:
+	if v: avant_gps = [menu.visible, fiche.visible, main.u.voir_orbites]; menu.visible = false; fiche.visible = false; quiz.visible = false; main.u.voir_orbites = false
+	else: menu.visible = avant_gps[0]; fiche.visible = true; main.u.voir_orbites = avant_gps[2]
+	bas.visible = not v; viseur.visible = v; bvitre.visible = v; bgps.text = "Quitter le GPS" if v else "Mode GPS"
+
+func montrer_vitre(v: bool) -> void: bvitre.text = "Montrer la Terre" if v else "Cacher la Terre"
 
 func finir_eclipse() -> void: hec.visible = false
 
@@ -176,7 +194,7 @@ func montrer_constellation(c: Dictionary) -> void:
 
 func credits() -> void:
 	fiche.visible = true
-	remplir_fiche("Crédits", "Sources des données", "Cartes des planètes: Solar System Scope, licence CC BY 4.0;Pluton, Cérès, Vesta et onze lunes: USGS, NASA, JPL, ESA, DLR (recadrées, teintées et complétées);Étoiles: HYG 4.1, David Nash, licence CC BY-SA 4.0;Constellations: d3-celestial, Olaf Frohn, licence BSD;Moteur: Godot Engine, licence MIT", "Les positions des planètes suivent les éléments orbitaux publiés par le JPL. Celles des petites lunes et des planètes naines sont approchées. Du côté nuit, une lumière d'appoint éclaire les lieux à voir de près. Les nébuleuses, trous noirs, galaxies, exoplanètes et lunes sans carte sont des vues d'artiste.")
+	remplir_fiche("Crédits", "Sources des données", "Cartes des planètes: Solar System Scope, licence CC BY 4.0;Pluton, Cérès, Vesta et onze lunes: USGS, NASA, JPL, ESA, DLR (recadrées, teintées et complétées);Étoiles: HYG 4.1, David Nash, licence CC BY-SA 4.0;Constellations: d3-celestial, Olaf Frohn, licence BSD;Nord magnétique: modèle WMM2025, NOAA et British Geological Survey;Moteur: Godot Engine, licence MIT", "Les positions des planètes suivent les éléments orbitaux publiés par le JPL. Celles des petites lunes et des planètes naines sont approchées. Du côté nuit, une lumière d'appoint éclaire les lieux à voir de près. Les nébuleuses, trous noirs, galaxies, exoplanètes et lunes sans carte sont des vues d'artiste.")
 
 func ecouter() -> void:
 	if DisplayServer.tts_is_speaking(): DisplayServer.tts_stop(); return
@@ -195,8 +213,17 @@ func distance(km: float) -> String:
 	if km < 10.0: return "%d m" % int(km*1000)
 	return nombre(km)+" km"
 
+## La fiche s'arrete au-dessus de la barre du bas : le texte defile, les boutons restent visibles.
+func limite_fiche() -> float: return size.y-(100.0 if bas.visible else 140.0)
+
+func ajuster_fiche() -> void:
+	var dq := minf(0.0, size.x*.5-810.0); quiz.offset_left = -330.0+dq; quiz.offset_right = 330.0+dq
+	var fixe := fiche.get_combined_minimum_size().y-defil.custom_minimum_size.y; var h := ceilf(minf(contenu.get_combined_minimum_size().y, maxf(80.0, limite_fiche()-fiche.position.y-fixe)))
+	if h != defil.custom_minimum_size.y: defil.custom_minimum_size.y = h
+	if fiche.size.y > fiche.get_combined_minimum_size().y+.5: fiche.size = Vector2(450,0)
+
 func actualiser() -> void:
-	if Engine.get_process_frames()%6 == 0: fiche.size = Vector2(450,0)
+	ajuster_fiche()
 	var d := Time.get_datetime_dict_from_unix_time(int((main.u.jd-2440587.5)*86400.0)); date.text = "%02d/%02d/%d  %02d:%02d UTC" % [d.day,d.month,d.year,d.hour,d.minute]
 	bvit.text = "Automatique" if main.eclipse.get("auto", false) else VIT[main.vit]; bvis.text = "Visite" if main.visite.is_empty() else "Arrêter"
 	main.musique.volume_db = lerpf(main.musique.volume_db, -24.0 if Engine.get_process_frames()%30 == 0 and parle_encore() else -15.0, .02)

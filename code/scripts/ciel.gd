@@ -7,6 +7,7 @@ var li: MeshInstance3D
 var noms := {}      # abreviation -> {nom, dir, texte, label, i}
 var voir_lignes := true
 var au_sol := false
+var vitre := false
 var jour := false
 var zenith := Vector3.UP
 var secret := false   # quiz : ne pas afficher le nom
@@ -57,4 +58,4 @@ func afficher(u: Univers, cx: float, cy: float, cz: float, choix: String, zoom_c
 	m_et.set_shader_parameter("gain", .03 if jour else 2.2 if zoom_ciel else 1.1)
 	var lv := (voir_lignes or choix != "") and d < 60.0 and not jour
 	if li: li.visible = lv; m_li.set_shader_parameter("force", .55 if zoom_ciel else .16); m_li.set_shader_parameter("choix", float(noms[choix].i) if choix != "" else -1.0)
-	for k in noms: noms[k].label.visible = not secret and ((lv and voir_noms and zoom_ciel and d < 5.0) or choix == k) and (not au_sol or noms[k].dir.dot(zenith) > .06)
+	for k in noms: noms[k].label.visible = not secret and ((lv and voir_noms and zoom_ciel and d < 5.0) or choix == k) and (not au_sol or vitre or noms[k].dir.dot(zenith) > .06)

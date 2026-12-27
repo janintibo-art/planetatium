@@ -55,6 +55,7 @@ var leger := false
 var foyer: Astre
 var lieux := {}      # id -> {id, nom, astre, loc, dist, infos, texte, label}
 var au_sol := false
+var vitre := false      # mode GPS : on voit a travers la Terre
 var jour := false
 var monde := false # pose ailleurs que sur la Terre
 var eclipse_sol := false # le ciel dessine lui-meme le Soleil et la Lune
@@ -467,6 +468,7 @@ func orienter(x: Astre) -> Basis:
 func afficher(cx: float, cy: float, cz: float, zoom_ciel: bool) -> void:
 	ecrans.clear()
 	for x in ([foyer, foyer.parent] if foyer.parent else [foyer]):
+		if vitre and x == foyer: continue
 		if x.style in ["iss","hubble","jwst","voyager","nebuleuse","anneau","amas","globulaire","spirale","irreguliere"]: continue
 		var e := ecart(x, foyer); var vx: float = e[0]-cx; var vy: float = e[1]-cy; var vz: float = e[2]-cz; var l := maxf(sqrt(vx*vx+vy*vy+vz*vz), 1e-9); var s := minf(x.rayon/l, .9999); ecrans.append([Vector3(vx/l, vy/l, vz/l), sqrt(1.0-s*s), x, comprime(l*ech)])
 	for x in astres:
@@ -510,7 +512,7 @@ func afficher(cx: float, cy: float, cz: float, zoom_ciel: bool) -> void:
 			elif x.elem.size() > 0: nomme = not loin and (x.rayon > 2000.0 or dk < 2.0*UA or x.id == "pluton")
 			elif x.a > 0.0: nomme = dk < x.a*14.0 and dk > x.rayon*3.0
 			else: nomme = x.angle > .012 and x.angle < 1.0 and x.id != "voielactee"
-		if au_sol and (x.solaire and x.id not in A_L_OEIL and not (monde and (x.id == "terre" or x.angle > .0012)) or x.cat == "Exoplanètes" or pos.normalized().dot(zenith) < .01 or eclipse_sol and x.id in ["soleil","lune"] or x.id == "lune" and part_ombre() > .001): nomme = false
+		if au_sol and (x.solaire and x.id not in A_L_OEIL and not (monde and (x.id == "terre" or x.angle > .0012)) or x.cat == "Exoplanètes" or not vitre and pos.normalized().dot(zenith) < .01 or eclipse_sol and x.id in ["soleil","lune"] or x.id == "lune" and part_ombre() > .001): nomme = false
 		x.label.visible = nomme; x.label.position = pos
 	var sl: Astre = par_id["soleil"]; var es := ecart(sl, foyer); var ds0 := Vector3(es[0]-cx, es[1]-cy, es[2]-cz)
 	for q in anneaux_pts:

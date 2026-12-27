@@ -8,16 +8,18 @@ Un planétarium interactif et éducatif, en français. Voyage dans l'Univers, zo
 
 | Version | Fichier | État |
 |---|---|---|
-| **Android** | [Planetatium_Android.apk (195 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Android.apk) | Essayée sur un téléphone |
+| **Android** | [Planetatium_Android.apk 6.2 (195 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v6.2/Planetatium_Android.apk) | Version 6.1 essayée sur un téléphone, 6.2 corrige l'affichage des fiches |
 | **PC, ultra HD** | [planetatium_pc_v5.zip (1,1 Go)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_v5.zip) | Essayée sur PC |
 | **PC VR** | [planetatium_pc_vr_v5.zip (228 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/planetatium_pc_vr_v5.zip) | Version de test, pas encore essayée dans un casque |
 | **Quest 3** | [Planetatium_Quest3.apk (194 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v5.0/Planetatium_Quest3.apk) | Version de test, pas encore essayée dans un casque |
+
+Les versions PC, PC VR et Quest 3 sont en 5.0. Le mode GPS existe seulement sur Android.
 
 Si quelque chose ne va pas, signale-le dans l'onglet [Issues](https://github.com/janintibo-art/planetatium/issues).
 
 ### Android
 
-Il faut Android 7 ou plus récent et un processeur ARM 64 bits, comme sur presque tous les téléphones récents. Ouvre le lien sur ton téléphone, puis touche le fichier téléchargé. Android demande d'autoriser l'installation depuis ton navigateur : accepte, puis touche « Installer ».
+Il faut Android 7 ou plus récent et un processeur ARM 64 bits, comme sur presque tous les téléphones récents. Ouvre le lien sur ton téléphone, puis touche le fichier téléchargé. Android demande d'autoriser l'installation depuis ton navigateur : accepte, puis touche « Installer ». Si Android répond que le package n'est pas valide, retélécharge le fichier : la copie reçue est sans doute abîmée.
 
 ### PC et PC VR
 
@@ -34,9 +36,12 @@ Active le mode développeur du casque, puis installe l'APK avec un outil comme S
 - Voir le ciel de ce soir depuis 12 lieux de la Terre
 - Revivre 8 vraies éclipses, depuis le sol ou depuis l'espace
 - Comparer la taille des planètes, des lunes et des étoiles
+- Sur Android, pointer le téléphone vers le ciel avec le **mode GPS** pour voir les étoiles et les constellations situées en face, et cacher la Terre pour voir celles sous l'horizon
 - Suivre des visites guidées, répondre au quiz et gagner des médailles
 
-Sur Android, l'application ne demande aucune autorisation d'accès au téléphone et ne se connecte pas à Internet.
+Sur Android, le mode GPS demande l'accès à la position du téléphone, pour calculer le ciel du lieu où tu es. Le calcul se fait sur le téléphone : l'application ne se connecte pas à Internet. Si tu refuses, elle montre le ciel de Paris, et tout le reste fonctionne.
+
+![Mode GPS avec la Terre cachée : le ciel sous nos pieds](captures/gps.jpg)
 
 | | |
 |---|---|
@@ -55,4 +60,4 @@ Le projet est dans le dossier [code](code). Il s'ouvre avec [Godot 4.8](https://
 
 ## Sources
 
-Cartes, étoiles et constellations viennent de Solar System Scope, de l'USGS, de la NASA, de la base HYG et de d3-celestial. Le détail et les licences sont dans [LICENCES.md](LICENCES.md).
+Cartes, étoiles et constellations viennent de Solar System Scope, de l'USGS, de la NASA, de la base HYG et de d3-celestial. Le nord magnétique vient du modèle WMM2025. Le détail et les licences sont dans [LICENCES.md](LICENCES.md).

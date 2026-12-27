@@ -52,6 +52,10 @@ var touches := {}
 var pince := 0.0
 var captures: Array = []
 var bouge := false
+var gps := false        # le ciel suit le telephone
+var bous := Boussole.new()
+var cherche_ciel := "" # astre ou constellation vers lequel guider
+var vise := Vector3.ZERO # sa direction vue depuis l'ecran
 var qualite := 1.0
 
 func _ready() -> void:
@@ -86,7 +90,9 @@ func _ready() -> void:
 		if a.begins_with("--captures="): faire_captures(a.trim_prefix("--captures="))
 		if a == "--cuisson": cuisson()
 		if a == "--banc": banc()
+		if a == "--telephone": get_window().content_scale_factor = 1.55
 		if a == "--essais": essais()
+		if a == "--fiches": essais_fiches()
 
 func preparer_sol() -> void:
 	m_sol = Univers.mat("sol"); m_dome = Univers.mat("dome"); m_dome.render_priority = -5; add_child(n_sol); n_sol.visible = false
@@ -269,6 +275,7 @@ func quitter_eclipse() -> void:
 
 func quitter_sol() -> void:
 	if sol.is_empty(): return
+	if gps: gps = false; bous.arreter(); cherche_ciel = ""; cacher_terre(false); ui.montrer_gps(false)
 	sol = {}; regler_monde({}); u.jd -= jd_retour; jd_retour = 0.0; n_sol.visible = false; u.au_sol = false; ciel.au_sol = false; constel = ""; fov_v = 50.0; u.actualiser_positions(); arriver(u.foyer); ui.fondu()
 
 ## Tourner la tete vers une direction du ciel ; faux si elle est sous l'horizon.
@@ -337,7 +344,43 @@ func decal(l: float, t: float) -> Vector3:
 func regard(d: Vector3) -> Basis:
 	return Basis.looking_at(d, Vector3.UP)
 
+## Le ciel en face du telephone : position par GPS, direction par la boussole et le gyroscope.
+func mode_gps(v: bool) -> void:
+	if v == gps: return
+	if not v: quitter_sol(); ui.montrer_astre(u.foyer); return
+	visite = []; aller("terre", true); voyage = {}; bous.demarrer(); gps = true; cherche_ciel = ""; vit = 1; placer_gps()
+	n_sol.visible = true; u.au_sol = true; ciel.au_sol = true; u.voir_noms = true; ciel.voir_lignes = true; ciel.secret = false; fov_v = 58.0; ui.montrer_gps(true); ui.fondu()
+
+## Cacher la Terre : les etoiles sous nos pieds deviennent visibles, un trait marque l'horizon.
+func cacher_terre(v: bool) -> void:
+	u.vitre = v; ciel.vitre = v; m_sol.set_shader_parameter("vitre", v); ui.montrer_vitre(v)
+
+func placer_gps() -> void:
+	var la := deg_to_rad(bous.lat); var lo := deg_to_rad(bous.lon); sol = {"id":"gps","nom":"ta position","lat":la,"loc":Vector3(cos(la)*cos(lo),sin(la),-cos(la)*sin(lo)),"infos":"","texte":""}
+
+func suivre_gps(dt: float) -> void:
+	bous.suivre(dt)
+	if captures.is_empty(): u.jd = Time.get_unix_time_from_system()/86400.0+2440587.5; u.actualiser_positions()
+	placer_gps()
+
+## Direction d'un astre ou d'une constellation, vue depuis le sol.
+func dir_ciel(id: String) -> Vector3:
+	if ciel.noms.has(id): return ciel.noms[id].dir
+	var e := Univers.ecart(u.foyer, u.par_id[id]); var c := pos_cam(); var a: float = -e[0]-c[0]; var b: float = -e[1]-c[1]; var d: float = -e[2]-c[2]; var l := sqrt(a*a+b*b+d*d); return Vector3(a/l, b/l, d/l)
+
+## Constellation dont le centre est le plus proche du milieu de l'ecran.
+func en_face() -> String:
+	var r := ""; var m := .90; var f := -rot.z
+	for k in ciel.noms: var d: float = ciel.noms[k].dir.dot(f); if d > m: m = d; r = k
+	return r
+
 func aller(id: String, instant := false) -> void:
+	if gps and (ciel.noms.has(id) or u.par_id.has(id) and id != "terre"):
+		cherche_ciel = id; noter(id)
+		if ciel.noms.has(id): ui.montrer_constellation(ciel.noms[id])
+		else: ui.montrer_astre(u.par_id[id])
+		return
+	if gps: quitter_sol()
 	if visites.has(id): lancer_visite(id); return
 	if u.par_id.has(id) or ciel.noms.has(id) or u.lieux.has(id) or sols.has(id) or mondes.has(id) or eclipses.has(id) or vues.has(id) or tailles.has(id): noter(id)
 	quitter_eclipse()
@@ -415,6 +458,7 @@ func _process(dt: float) -> void:
 	dist_v = clampf(dist_v, u.foyer.vue_min(), (17000.0 if u.foyer.id == "soleil" else 400.0) if u.foyer.style != "spirale" else 12.0); dist = lerpf(dist, dist_v, 1.0-exp(-dt*(2.5 if not lieu.is_empty() or dist_v > 450.0 else 6.0))); fov = lerpf(fov, fov_v, 1.0-exp(-dt*5.0))
 	if not lieu.is_empty(): suivre(dt)
 	suivre_eclipse(dt)
+	if gps: suivre_gps(dt)
 	u.appoint = lerpf(u.appoint, 0.0 if lieu.is_empty() or lieu.id == "l_paris" else 1.0, 1.0-exp(-dt*2.0))
 	if not visite.is_empty(): avancer_visite(dt)
 	elif lieu.is_empty() and sol.is_empty() and quiet > 25.0 and voyage.is_empty() and not ciel_mode and captures.is_empty() and not vr: lacet += dt*.02
@@ -428,8 +472,10 @@ func _process(dt: float) -> void:
 	if ciel_mode: but = decal(lacet, tangage)
 	if not sol.is_empty():
 		var b := repere_sol(); var z := b.y; u.zenith = z; ciel.zenith = z; n_sol.basis = b; u.ech = ref; rot = Basis.looking_at(dir_regard(), z)
+		if gps:
+			var q := bous.vue(); rot = b*q; az = fposmod(rad_to_deg(atan2(-q.z.x, q.z.z)), 360.0); haut = rad_to_deg(asin(clampf(-q.z.y,-1.0,1.0))); vise = Vector3.ZERO if cherche_ciel == "" else dir_ciel(cherche_ciel)*rot; constel = cherche_ciel if ciel.noms.has(cherche_ciel) else ""
 		if vr: var a := deg_to_rad(az); rot = Basis.looking_at(b*Vector3(sin(a),0,-cos(a)), z)
-		var s := dir_sol(u.foyer)*b; m_sol.set_shader_parameter("hs", s.y); m_sol.set_shader_parameter("sl", s); if u.monde: var hs2 := u.soleil_de(u.foyer); m_dome.set_shader_parameter("rs", hs2.rayon/maxf(1.0, sqrt(pow(hs2.lx-u.foyer.lx,2)+pow(hs2.ly-u.foyer.ly,2)+pow(hs2.lz-u.foyer.lz,2))));
+		var s := dir_sol(u.foyer)*b if not gps else Vector3(0,-1,0); m_sol.set_shader_parameter("hs", s.y); m_sol.set_shader_parameter("sl", s); if u.monde: var hs2 := u.soleil_de(u.foyer); m_dome.set_shader_parameter("rs", hs2.rayon/maxf(1.0, sqrt(pow(hs2.lx-u.foyer.lx,2)+pow(hs2.ly-u.foyer.ly,2)+pow(hs2.lz-u.foyer.lz,2))));
 		if not u.eclipse_sol: m_dome.set_shader_parameter("sl", s)
 	elif voyage.is_empty(): u.ech = ref; rot = regard(but)
 	else:
@@ -454,6 +500,7 @@ func adapter_noms() -> void:
 
 ## Vrai si la lumiere du jour efface les etoiles.
 func plein_jour() -> bool:
+	if gps: return false
 	if u.monde and not sol.is_empty() and sol.air != .93 and sol.air != .96: return sol.air > .99
 	return not sol.is_empty() and dir_sol(u.foyer).dot(repere_sol().y) > -.06 and (eclipse.is_empty() or not eclipse.solaire or eclipse.cache < .985)
 
@@ -461,6 +508,7 @@ func tourner(dx: float, dy: float) -> void:
 	quiet = 0.0; tang_but = NAN
 	if not compar.is_empty(): compar.cx -= dx*compar.z*.00095; return
 	if not eclipse.is_empty(): eclipse.libre = true
+	if gps: bous.recalage -= dx*.06*fov/50.0; return
 	if not sol.is_empty(): var q := .085*fov/50.0; az = fposmod(az-dx*q, 360.0); haut = clampf(haut+dy*q, -25.0, 89.0); return
 	var k := .005*(fov/50.0 if ciel_mode else clampf((dist-1.0)*.55,.03,1.0))
 	if ciel_mode: lacet += dx*k; tangage += dy*k
@@ -541,6 +589,10 @@ func faire_captures(s: String) -> void:
 	for k in captures:
 		var p: PackedStringArray = k.split(":")
 		if p[0] == "carnet": ui.montrer_carnet()
+		elif p[0] == "gps": # gps:zoom:fichier:ui:azimut:hauteur[:recherche[:1 pour cacher la Terre]] avec un telephone simule
+			mode_gps(true); var q := Basis.from_euler(Vector3(deg_to_rad(float(p[5])), -deg_to_rad(float(p[4])-bous.declin), 0)); bous.B = q; bous.pret = true; bous.faux = true; bous.aimant = true; bous.force = 48.0; bous.trouvee = true; afficher_directions()
+			if p.size() > 6 and p[6] != "": aller(p[6])
+			cacher_terre(p.size() > 7 and p[7] == "1")
 		else: aller(p[0], true)
 		ui.visible = p[3] == "1"
 		if float(p[1]) > 0:
@@ -548,7 +600,8 @@ func faire_captures(s: String) -> void:
 			elif not compar.is_empty(): compar.zv *= float(p[1]); compar.z = compar.zv
 			else: dist_v = float(p[1]); dist = dist_v
 		if not lieu.is_empty(): u.appoint = 0.0 if lieu.id == "l_paris" else 1.0
-		if p.size() > 5 and not sol.is_empty(): az += float(p[4]); haut += float(p[5]); fov = fov_v
+		if gps: pass
+		elif p.size() > 5 and not sol.is_empty(): az += float(p[4]); haut += float(p[5]); fov = fov_v
 		elif p.size() > 5: lacet += deg_to_rad(float(p[4])); tangage += deg_to_rad(float(p[5]))
 		if p.size() > 7 and not eclipse.is_empty():
 			if p[7] == "1": voir_eclipse(p[0], true)
@@ -556,6 +609,10 @@ func faire_captures(s: String) -> void:
 		for i in 40: await get_tree().process_frame
 		await RenderingServer.frame_post_draw; DirAccess.make_dir_recursive_absolute("user://captures"); photo(("res://captures/%s.png" if OS.has_feature("editor") else "user://captures/%s.png") % p[2]); print("capture ", p[2], " fps ", Engine.get_frames_per_second())
 	get_tree().quit()
+
+func afficher_directions() -> void: # directions calculees, a comparer avec un autre calcul
+	for k in ["sirius","polaris","vega","jupiter","lune","saturne"]:
+		if u.par_id.has(k): var d := dir_ciel(k)*repere_sol(); print("ciel ", k, " jd ", "%.6f" % u.jd, " az %.3f haut %.3f" % [fposmod(rad_to_deg(atan2(d.x,-d.z)),360.0), rad_to_deg(asin(d.y))])
 
 func banc() -> void:
 	var vx := DisplayServer.tts_get_voices_for_language("fr"); print("voix francaises : ", vx.size())
@@ -576,6 +633,28 @@ func banc() -> void:
 ## Verifie chaque destination, un voyage complet, la visite et le quiz (sans affichage).
 func essais() -> void:
 	var n := 0; var err := 0
+	for suite in ["s_paris","m_mars" if mondes.has("m_mars") else mondes.keys()[1],eclipses.keys()[0],vues.keys()[0],tailles.keys()[0],"l_tycho","terre","v_decouverte",""]:
+		mode_gps(true); bous.faux = true; await get_tree().process_frame
+		for id in ["Ori","lune","jupiter","sirius"]:
+			aller(id); await get_tree().process_frame
+			if not gps or cherche_ciel != id or absf(vise.length()-1.0) > .001: err += 1; print("ERREUR gps cherche ", id, " ", vise)
+		if u.foyer.id != "terre" or not n_sol.visible or ui.bas.visible: err += 1; print("ERREUR gps etat")
+		cacher_terre(true); await get_tree().process_frame; await get_tree().process_frame; var bas_vus := 0; var caches := 0
+		for k in ciel.noms:
+			if ciel.noms[k].dir.dot(repere_sol().y) < -.06: bas_vus += int(ciel.noms[k].label.visible); caches += int(not ciel.noms[k].label.visible)
+		if bas_vus < 20 or caches > 0 or not ui.bvitre.visible: err += 1; print("ERREUR terre cachee ", bas_vus, " ", caches)
+		if suite == "s_paris":
+			cacher_terre(false); await get_tree().process_frame; await get_tree().process_frame
+			for k in ciel.noms:
+				if ciel.noms[k].dir.dot(repere_sol().y) < -.06 and k != cherche_ciel and ciel.noms[k].label.visible: err += 1; print("ERREUR terre montree ", k)
+			cacher_terre(true)
+		if suite == "": mode_gps(false)
+		else: aller(suite)
+		await get_tree().process_frame
+		if u.vitre or ciel.vitre or ui.bvitre.visible or m_sol.get_shader_parameter("vitre"): err += 1; print("ERREUR terre restee cachee ", suite)
+		if gps or not ui.bas.visible or ui.viseur.visible or suite in ["", "terre", "l_tycho"] and not sol.is_empty(): err += 1; print("ERREUR sortie gps vers ", suite)
+		visite = []; n += 1
+	aller("terre", true)
 	for id in u.par_id.keys()+ciel.noms.keys()+u.lieux.keys():
 		aller(id, true); await get_tree().process_frame; n += 1; var c := pos_cam(); var l := sqrt(c[0]*c[0]+c[1]*c[1]+c[2]*c[2])/u.foyer.rayon
 		if not is_finite(l) or absf(l-dist) > .01*dist: err += 1; print("ERREUR position ", id, " ", l)
@@ -654,6 +733,32 @@ func essais() -> void:
 	print("questions vues : ", ui.vus)
 	ui.repondre(ui.qr[0]); ui.echap(); ui.cherche.text = "etoile"; ui.remplir("etoile"); await get_tree().process_frame
 	print("ESSAIS destinations=", n, " erreurs=", err); get_tree().quit()
+
+## Verifie que chaque fiche tient au-dessus de la barre et que son texte defile au doigt.
+func essais_fiches() -> void:
+	var n := 0; var err := 0; var longues := 0; var pire := ""; var mx := 0.0; ui.parle.visible = true; var l: Array = destinations(); l.append_array(["+carnet","+credits"])
+	for mode in ["normal","gps"]:
+		if mode == "gps": mode_gps(true); bous.faux = true; l = ciel.noms.keys()+["lune","jupiter","sirius"]; ui.fiche.visible = true
+		for id in l:
+			if id == "+carnet": ui.montrer_carnet()
+			elif id == "+credits": ui.credits()
+			else: aller(id, true)
+			for i in 4: await get_tree().process_frame
+			n += 1; var bout: float = ui.fiche.position.y+ui.fiche.size.y; var c: float = ui.contenu.get_combined_minimum_size().y; var s: float = ui.defil.size.y
+			if bout > ui.limite_fiche()+1.0 or ui.parle.get_global_rect().end.y > ui.limite_fiche() or s < 80.0: err += 1; print("ERREUR fiche ", id, " bas ", bout, " limite ", ui.limite_fiche(), " texte ", s)
+			if c > s+1.0:
+				longues += 1; if c-s > mx: mx = c-s; pire = id
+				ui.defil.scroll_vertical = 100000; await get_tree().process_frame
+				if absf(ui.defil.scroll_vertical-(c-s)) > 2.0: err += 1; print("ERREUR defilement ", id, " ", ui.defil.scroll_vertical, " ", c-s)
+			elif ui.fiche.size.y > ui.fiche.get_combined_minimum_size().y+1.0: err += 1; print("ERREUR fiche trop haute ", id)
+	mode_gps(false); ui.credits(); for i in 4: await get_tree().process_frame
+	Input.emulate_touch_from_mouse = true; var p: Vector2 = ui.defil.get_global_rect().get_center(); var ech := get_viewport().get_final_transform() # meme chemin qu'un vrai doigt
+	var t := InputEventScreenTouch.new(); t.pressed = true; t.position = ech*p; Input.parse_input_event(t); await get_tree().process_frame
+	for i in 10:
+		var d := InputEventScreenDrag.new(); d.position = ech*(p+Vector2(0,-12*i-12)); d.relative = Vector2(0,-12)*ech.get_scale(); Input.parse_input_event(d); await get_tree().process_frame
+	t = InputEventScreenTouch.new(); t.pressed = false; t.position = ech*(p+Vector2(0,-120)); Input.parse_input_event(t); await get_tree().process_frame
+	print("glisse au doigt : ", ui.defil.scroll_vertical, " tactile ", DisplayServer.is_touchscreen_available()); if ui.defil.scroll_vertical < 60: err += 1; print("ERREUR glisse")
+	print("FICHES vues=", n, " longues=", longues, " pire=", pire, " (", mx, ") ecran=", ui.size, " erreurs=", err); get_tree().quit()
 
 ## Outil : ecrit textures/lite/<id>.jpg pour tous les astres sans carte (a lancer sans --leger, avant import).
 func cuisson() -> void:

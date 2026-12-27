@@ -6,6 +6,7 @@ uniform float hs=-.3; // sinus de la hauteur du Soleil
 uniform float lum=1.; // part du Soleil visible pendant une eclipse
 uniform bool monde=false; // sol d'un autre astre
 uniform bool simple=false;
+uniform bool vitre=false; // Terre cachee : il ne reste qu'un trait a l'horizon
 uniform vec3 sl=vec3(0,1,0);
 uniform vec3 c1 : source_color; uniform vec3 c2 : source_color; uniform vec3 brume : source_color;
 uniform float air=0.; uniform float relief=.05; uniform float crat=1.; uniform float graine=0.;
@@ -14,6 +15,7 @@ void vertex(){ pl=VERTEX; }
 float bosses(vec2 p, float lod){ float h=fbm(vec3(p*.22,graine),4)*1.6+fbm(vec3(p*1.7,graine+4.),3)*.30*(1.-smoothstep(.15,.6,lod));
 	if(crat>0.&&!simple) h+=(crateres(vec3(p*.16,graine+.5))*.85*(1.-smoothstep(1.2,4.,lod))+crateres(vec3(p*.9,graine+7.5))*.16*(1.-smoothstep(.2,.8,lod)))*crat; return h; }
 void fragment(){ vec3 d=normalize(pl); vec2 a=normalize(d.xz+vec2(1e-5));
+	if(vitre){ if(abs(d.y)>fwidth(d.y)*1.2) discard; ALBEDO=vec3(.30,.22,.09); } else
 	if(!monde){
 		float h=.004+.030*fbm(vec3(a*3.,1.),4)+.010*vn(vec3(a*42.,5.))*step(.45,vn(vec3(a*6.,9.)));
 		if(d.y>h) discard;
