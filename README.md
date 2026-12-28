@@ -10,10 +10,10 @@ Un planétarium interactif et éducatif, en français. Voyage dans l'Univers, zo
 |---|---|---|
 | **Android** | [Planetatium_Android.apk 7.0 (221 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Android.apk) | Version 6.2 essayée sur un téléphone, 7.0 ajoute 167 destinations |
 | **PC, ultra HD** | [planetatium_pc_v7.zip (873 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_v7.zip) | Essayée sur PC |
-| **PC VR** | [planetatium_pc_vr_v7.zip (212 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.0/planetatium_pc_vr_v7.zip) | Version de test, pas encore essayée dans un casque |
-| **Quest 3** | [Planetatium_Quest3.apk (212 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.0/Planetatium_Quest3.apk) | Version de test, pas encore essayée dans un casque |
+| **PC VR** | [planetatium_pc_vr_v7_1.zip (183 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.1/planetatium_pc_vr_v7_1.zip) | Version de test 7.1, pas encore essayée dans un casque avec Link |
+| **Quest 3** | [Planetatium_Quest3.apk 7.1 (212 Mo)](https://github.com/janintibo-art/planetatium/releases/download/v7.1/Planetatium_Quest3.apk) | Essayée sur un Quest 3 |
 
-Toutes les versions sont en 7.0, avec 509 destinations. Le mode GPS existe seulement sur Android.
+Toutes les versions ont 509 destinations. Android et PC sont en 7.0, Quest et PC VR en 7.1 : menu plus net et plus grand, noms stables. Le mode GPS existe seulement sur Android.
 
 Si quelque chose ne va pas, signale-le dans l'onglet [Issues](https://github.com/janintibo-art/planetatium/issues).
 

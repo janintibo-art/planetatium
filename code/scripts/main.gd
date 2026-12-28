@@ -74,7 +74,7 @@ func _ready() -> void:
 	lampe.light_energy = 1.5; lampe.shadow_enabled = false; add_child(lampe)
 	ui = Interface.new(); ui.main = self
 	var xr := XRServer.find_interface("OpenXR") if OS.has_feature("vr") else null
-	if xr and xr.is_initialized():
+	if xr and xr.is_initialized() or "--vr-essai" in OS.get_cmdline_user_args():
 		vr = load("res://scripts/vr.gd").new(); vr.main = self; add_child(vr); cam = vr.camera
 	else:
 		cam = Camera3D.new(); rig.add_child(cam); cam.current = true
@@ -93,6 +93,7 @@ func _ready() -> void:
 		if a == "--telephone": get_window().content_scale_factor = 1.55
 		if a == "--essais": essais()
 		if a == "--fiches": essais_fiches()
+		if a == "--tete" and vr: vr.essai_tete()
 
 func preparer_sol() -> void:
 	m_sol = Univers.mat("sol"); m_dome = Univers.mat("dome"); m_dome.render_priority = -5; add_child(n_sol); n_sol.visible = false

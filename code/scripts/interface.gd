@@ -49,9 +49,9 @@ func style(c: Color, r := 14, m := 14) -> StyleBoxFlat:
 func _ready() -> void:
 	set_anchors_and_offsets_preset(PRESET_FULL_RECT); mouse_filter = MOUSE_FILTER_IGNORE
 	var th := Theme.new(); th.default_font_size = 21; var bl := Color(.93,.96,1)
-	for k in [["normal",Color(.12,.18,.32,.75)],["hover",Color(.20,.32,.56,.9)],["pressed",Color(.25,.45,.85,.95)],["focus",Color(0,0,0,0)]]:
+	for k in [["normal",Color(.12,.18,.32,.97 if main.vr else .75)],["hover",Color(.20,.32,.56,.9)],["pressed",Color(.25,.45,.85,.95)],["focus",Color(0,0,0,0)]]:
 		th.set_stylebox(k[0],"Button",style(k[1],10,10)); if k[0] in ["normal","focus"]: th.set_stylebox(k[0],"LineEdit",style(k[1],10,10))
-	th.set_stylebox("panel","PanelContainer",style(Color(.025,.045,.10,.80))); th.set_stylebox("panel","Tree",StyleBoxEmpty.new()); th.set_stylebox("focus","Tree",StyleBoxEmpty.new())
+	th.set_stylebox("panel","PanelContainer",style(Color(.025,.045,.10,.97 if main.vr else .80))); th.set_stylebox("panel","Tree",StyleBoxEmpty.new()); th.set_stylebox("focus","Tree",StyleBoxEmpty.new())
 	for k in ["selected","selected_focus"]: th.set_stylebox(k,"Tree",style(Color(.2,.4,.8,.6),8,4))
 	th.set_stylebox("hovered","Tree",style(Color(.2,.35,.6,.35),8,4)); th.set_constant("v_separation","Tree",11); th.set_constant("scroll_speed","Tree",40); th.set_color("font_color","Tree",bl); th.set_color("guide_color","Tree",Color(1,1,1,.04)); theme = th
 	menu = PanelContainer.new(); add_child(menu); menu.set_anchors_and_offsets_preset(PRESET_LEFT_WIDE); menu.offset_left=18; menu.offset_top=84; menu.offset_right=398; menu.offset_bottom=-100
@@ -73,7 +73,7 @@ func _ready() -> void:
 	fb.add_child(distl)
 	bpos.text = "Se poser ici"; bpos.focus_mode = FOCUS_NONE; bpos.visible = false; bpos.pressed.connect(func(): main.visite = []; main.aller(monde_ici)); fb.add_child(bpos)
 	fb.add_child(hec); hec.visible = false; bec = bouton(hec,"Voir depuis l'espace",func(): main.voir_eclipse(main.eclipse.id, not main.eclipse.espace)); bouton(hec,"Rejouer",func(): main.voir_eclipse(main.eclipse.id, main.eclipse.espace))
-	parle.text = "Écouter la fiche"; parle.pressed.connect(ecouter); fb.add_child(parle); parle.visible = DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH)
+	parle.text = "Écouter la fiche"; parle.pressed.connect(ecouter); fb.add_child(parle); parle.visible = voix()
 	bas = PanelContainer.new(); add_child(bas); bas.set_anchors_and_offsets_preset(PRESET_BOTTOM_WIDE); bas.offset_left=18; bas.offset_right=-18; bas.offset_top=-86; bas.offset_bottom=-14
 	var h := HBoxContainer.new(); h.alignment = BoxContainer.ALIGNMENT_CENTER; h.add_theme_constant_override("separation",10); bas.add_child(h)
 	date.custom_minimum_size = Vector2(232,0); h.add_child(date)
@@ -135,7 +135,7 @@ func remplir_fiche(n: String, s: String, inf: String, t: String) -> void:
 	bpos.visible = false; titre.text = n; sorte.text = s; var b := ""
 	for l in inf.split(";", false): var k := l.split(":", true, 1); b += "[color=#8fb4ff]%s :[/color] %s\n" % [k[0], k[1].strip_edges() if k.size() > 1 else ""]
 	infos.text = b+("\n" if b != "" else "")+t; lu = n+". "+t; defil.scroll_vertical = 0; ajuster_fiche.call_deferred()
-	if DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH): DisplayServer.tts_stop()
+	if voix(): DisplayServer.tts_stop()
 
 func montrer_astre(x: Astre) -> void:
 	if quiz.visible: fiche.visible = false
@@ -176,13 +176,13 @@ func montrer_taille(l: Dictionary) -> void:
 	remplir_fiche(l.nom, "Comparer les tailles", "", l.texte+"\n\nLes tailles sont à l'échelle, pas les distances. Fais glisser pour te déplacer, et zoome pour approcher.")
 
 func taire() -> void:
-	if DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH): DisplayServer.tts_stop()
+	if voix(): DisplayServer.tts_stop()
 
 func parle_encore() -> bool:
-	return DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH) and DisplayServer.tts_is_speaking()
+	return voix() and DisplayServer.tts_is_speaking()
 
 func lire() -> void:
-	if not DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH): return
+	if not voix(): return
 	var v := DisplayServer.tts_get_voices_for_language("fr")
 	if v.size() > 0: DisplayServer.tts_stop(); DisplayServer.tts_speak(lu, v[0])
 
@@ -269,3 +269,7 @@ func echap() -> void:
 	else: main.visite = []
 
 func basculer() -> void: visible = not visible
+
+## Le Quest annonce une voix mais n en a pas.
+func voix() -> bool:
+	return DisplayServer.has_feature(DisplayServer.FEATURE_TEXT_TO_SPEECH) and not (main.vr and main.u.leger)
